@@ -9,11 +9,10 @@ import {
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { ClipReveal } from "@/components/ClipReveal";
+import { HeroAmbience } from "@/components/HeroAmbience";
 import { HeroFloatingUI } from "@/components/HeroFloatingUI";
 import { useProgressiveMotion } from "@/hooks/useProgressiveMotion";
 import { appleEase, floatLoop } from "@/lib/motion";
-
-const bouncers = ["terminal", "deployed_code", "sdk", "neurology"] as const;
 
 function HeroTitleLine({
 	children,
@@ -88,6 +87,7 @@ export function HeroSection() {
 			id="home"
 			className="relative flex min-h-dvh flex-col justify-center overflow-hidden"
 		>
+			<HeroAmbience />
 			<motion.div
 				style={{ y: contentY, opacity: contentOpacity }}
 				className="section-container relative z-[5] grid grid-cols-1 gap-10 pt-24 pb-12 lg:grid-cols-[5fr_4fr] lg:items-center lg:gap-16 md:py-16"
@@ -138,19 +138,9 @@ export function HeroSection() {
 							</a>
 						</div>
 					</ClipReveal>
-
-					<ClipReveal delay={0.94} className="mt-10">
-						<div className="bouncer-row !justify-start" aria-hidden="true">
-							{bouncers.map((icon) => (
-								<span key={icon} className="bouncer">
-									<span className="symbol">{icon}</span>
-								</span>
-							))}
-						</div>
-					</ClipReveal>
 				</div>
 
-				<div className="block min-w-0 w-full overflow-visible">
+				<div className="hero-stage block min-w-0 w-full">
 					<HeroFloatingUI
 						shouldEnter={enter}
 						shouldAnimateAmbient={ambient}
@@ -163,7 +153,7 @@ export function HeroSection() {
 				style={{ opacity: scrollOpacity }}
 				className="absolute bottom-6 left-1/2 z-[5] flex -translate-x-1/2 flex-col items-center gap-2 [@media(max-height:600px)]:hidden"
 			>
-				<span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground/70">
+				<span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground/70 dark:text-[var(--c-muted)]">
 					{t("scroll")}
 				</span>
 				<motion.div

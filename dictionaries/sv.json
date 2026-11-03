@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Nästa generations lärplattform (LMS) designad för att transformera hur studenter lär sig och lärare undervisar. OptimoLMS använder AI för att automatiskt sammanfatta långa dokument, extrahera nyckelkoncept från presentationer, generera personligt anpassat studiematerial och erbjuda omedelbar hjälp när studenter behöver det. Genom att minska tiden som läggs på att söka efter innehåll skapas en effektivare inlärningsupplevelse."
+				"description": "Nästa generations lärplattform (LMS) designad för att transformera hur studenter lär sig och lärare undervisar. OptimoLMS använder AI för att automatiskt sammanfatta långa dokument, extrahera nyckelkoncept från presentationer, generera personligt anpassat studiematerial och erbjuda omedelbar hjälp när studenter behöver det. Genom att minska tiden som läggs på att söka efter innehåll skapas en effektivare inlärningsupplevelse.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "En omfattande HR- och personalhanteringsplattform som kombinerar traditionella HR-processer med kraftfulla CRM-funktioner. Från onboarding, närvarospårning, lönehantering och medarbetarsamtal till kandidatpipelines, rekryteringsflöden och hantering av kundrelationer, plattformen centraliserar varje aspekt av HR i ett enda ekosystem."
+				"description": "En omfattande HR- och personalhanteringsplattform som kombinerar traditionella HR-processer med kraftfulla CRM-funktioner. Från onboarding, närvarospårning, lönehantering och medarbetarsamtal till kandidatpipelines, rekryteringsflöden och hantering av kundrelationer, plattformen centraliserar varje aspekt av HR i ett enda ekosystem.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "En kollaborativ social plattform byggd kring delade upplevelser. Användare kan skapa privata eller publika grupper där vänner, familjer eller team kan chatta, dela media och bevara sina mest meningsfulla minnen på en och samma plats. Moments förvandlar konversationer till en levande tidslinje av delade upplevelser."
+				"description": "En kollaborativ social plattform byggd kring delade upplevelser. Användare kan skapa privata eller publika grupper där vänner, familjer eller team kan chatta, dela media och bevara sina mest meningsfulla minnen på en och samma plats. Moments förvandlar konversationer till en levande tidslinje av delade upplevelser.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "En AI-chattplattform som ger användare fullständig kontroll över sin AI-upplevelse. Istället för att betala återkommande prenumerationsavgifter kan användare helt enkelt ansluta sina egna API-nycklar och omedelbart få tillgång till sina favorit-AI-modeller via ett rent och intuitivt gränssnitt, med fullt ägandeskap över användning och kostnader."
+				"description": "En AI-chattplattform som ger användare fullständig kontroll över sin AI-upplevelse. Istället för att betala återkommande prenumerationsavgifter kan användare helt enkelt ansluta sina egna API-nycklar och omedelbart få tillgång till sina favorit-AI-modeller via ett rent och intuitivt gränssnitt, med fullt ägandeskap över användning och kostnader.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Hör av dig",
@@ -140,8 +146,6 @@
 			"message": "Meddelande",
 			"messagePlaceholder": "Berätta om ditt projekt...",
 			"submit": "Skicka meddelande",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

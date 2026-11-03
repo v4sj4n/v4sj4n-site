@@ -8,10 +8,7 @@ export function Footer() {
 	const year = new Date().getFullYear();
 
 	return (
-		<footer
-			className="border-t"
-			style={{ borderColor: "var(--theme-outline-variant)" }}
-		>
+		<footer className="border-t" style={{ borderColor: "var(--c-line)" }}>
 			<Reveal variant="fadeIn">
 				<div className="section-container flex flex-col items-center justify-between gap-4 py-10 text-[13px] text-muted-foreground sm:flex-row">
 					<p>{t("copyright", { year })}</p>

@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "System zarządzania nauczaniem (LMS) nowej generacji zaprojektowany z myślą o transformacji sposobu, w jaki studenci się uczą, a nauczyciele nauczają. OptimoLMS wykorzystuje sztuczną inteligencję do automatycznego podsumowywania długich dokumentów, wyciągania kluczowych pojęć z prezentacji, generowania spersonalizowanych materiałów edukacyjnych oraz zapewniania natychmiastowej pomocy zawsze wtedy, gdy studenci tego potrzebują. Zmniejszając czas spędzany na przeszukiwaniu treści i zwiększając zaangażowanie, tworzy inteligentniejsze, bardziej wydajne środowisko edukacyjne."
+				"description": "System zarządzania nauczaniem (LMS) nowej generacji zaprojektowany z myślą o transformacji sposobu, w jaki studenci się uczą, a nauczyciele nauczają. OptimoLMS wykorzystuje sztuczną inteligencję do automatycznego podsumowywania długich dokumentów, wyciągania kluczowych pojęć z prezentacji, generowania spersonalizowanych materiałów edukacyjnych oraz zapewniania natychmiastowej pomocy zawsze wtedy, gdy studenci tego potrzebują. Zmniejszając czas spędzany na przeszukiwaniu treści i zwiększając zaangażowanie, tworzy inteligentniejsze, bardziej wydajne środowisko edukacyjne.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Kompleksowa platforma do zarządzania zasobami ludzkimi i kadrami, łącząca tradycyjne operacje HR z potężnymi możliwościami systemów CRM. Od onboardingu pracowników, śledzenia obecności, zarządzania płacami i ocen wydajności, po rekrutację, procesy kadrowe i zarządzanie relacjami z klientami, platforma centralizuje każdy aspekt HR w jednym ekosystemie."
+				"description": "Kompleksowa platforma do zarządzania zasobami ludzkimi i kadrami, łącząca tradycyjne operacje HR z potężnymi możliwościami systemów CRM. Od onboardingu pracowników, śledzenia obecności, zarządzania płacami i ocen wydajności, po rekrutację, procesy kadrowe i zarządzanie relacjami z klientami, platforma centralizuje każdy aspekt HR w jednym ekosystemie.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Współdzielona platforma społecznościowa zbudowana wokół wspólnych doświadczeń. Użytkownicy mogą tworzyć prywatne lub publiczne grupy, w których znajomi, rodziny lub zespoły mogą czatować, udostępniać multimedia i zachowywać swoje najważniejsze wspomnienia w jednym miejscu. Moments przekształca rozmowy w żywą linię czasu wspólnych przeżyć."
+				"description": "Współdzielona platforma społecznościowa zbudowana wokół wspólnych doświadczeń. Użytkownicy mogą tworzyć prywatne lub publiczne grupy, w których znajomi, rodziny lub zespoły mogą czatować, udostępniać multimedia i zachowywać swoje najważniejsze wspomnienia w jednym miejscu. Moments przekształca rozmowy w żywą linię czasu wspólnych przeżyć.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Platforma czatu AI, która daje użytkownikom pełną kontrolę nad ich interakcją z technologią sztucznej inteligencji. Zamiast płacić powtarzające się opłaty subskrypcyjne, użytkownicy mogą po prostu podpiąć własne klucze API i natychmiast uzyskać dostęp do ulubionych modeli AI za pośrednictwem czystego i intuicyjnego interfejsu, zachowując pełną kontrolę nad wydatkami."
+				"description": "Platforma czatu AI, która daje użytkownikom pełną kontrolę nad ich interakcją z technologią sztucznej inteligencji. Zamiast płacić powtarzające się opłaty subskrypcyjne, użytkownicy mogą po prostu podpiąć własne klucze API i natychmiast uzyskać dostęp do ulubionych modeli AI za pośrednictwem czystego i intuicyjnego interfejsu, zachowując pełną kontrolę nad wydatkami.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -113,7 +117,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Skontaktuj się",
@@ -148,8 +154,6 @@
 			"message": "Wiadomość",
 			"messagePlaceholder": "Opowiedz mi o swoim projekcie...",
 			"submit": "Wyślij wiadomość",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

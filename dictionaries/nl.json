@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Een next-generation Learning Management System (LMS) ontworpen om de manier waarop studenten leren en docenten lesgeven te transformeren. OptimoLMS maakt gebruik van AI om lange documenten automatisch samen te vatten, kernconcepten uit presentaties te extraheren, gepersonaliseerd leermateriaal te genereren en direct hulp te bieden wanneer studenten dat nodig hebben. Door zoektijden naar inhoud te verminderen en betrokkenheid te vergroten, creëert het een intelligentere, efficiëntere leerervaring."
+				"description": "Een next-generation Learning Management System (LMS) ontworpen om de manier waarop studenten leren en docenten lesgeven te transformeren. OptimoLMS maakt gebruik van AI om lange documenten automatisch samen te vatten, kernconcepten uit presentaties te extraheren, gepersonaliseerd leermateriaal te genereren en direct hulp te bieden wanneer studenten dat nodig hebben. Door zoektijden naar inhoud te verminderen en betrokkenheid te vergroten, creëert het een intelligentere, efficiëntere leerervaring.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Een uitgebreid HR- en personeelsbeheerplatform dat traditionele HR-processen combineert met krachtige CRM-mogelijkheden. Van onboarding van medewerkers, urenregistratie, salarisadministratie en functioneringsgesprekken tot kandidatenpipelines, wervingsworkflows en klantrelatiebeheer; het platform centraliseert elk aspect van human resources in één enkel ecosysteem."
+				"description": "Een uitgebreid HR- en personeelsbeheerplatform dat traditionele HR-processen combineert met krachtige CRM-mogelijkheden. Van onboarding van medewerkers, urenregistratie, salarisadministratie en functioneringsgesprekken tot kandidatenpipelines, wervingsworkflows en klantrelatiebeheer; het platform centraliseert elk aspect van human resources in één enkel ecosysteem.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Een interactief sociaal platform gebouwd rond gedeelde ervaringen. Gebruikers kunnen besloten of openbare groepen aanmaken waar vrienden, families of teams kunnen chatten, media kunnen delen en hun meest betekenisvolle herinneringen op één plek kunnen bewaren. Moments transformeert gesprekken in een levende tijdlijn van gedeelde ervaringen."
+				"description": "Een interactief sociaal platform gebouwd rond gedeelde ervaringen. Gebruikers kunnen besloten of openbare groepen aanmaken waar vrienden, families of teams kunnen chatten, media kunnen delen en hun meest betekenisvolle herinneringen op één plek kunnen bewaren. Moments transformeert gesprekken in een levende tijdlijn van gedeelde ervaringen.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Een AI-chatplatform dat gebruikers volledige controle geeft over hun AI-ervaring. In plaats van terugkerende abonnementskosten te betalen, kunnen gebruikers eenvoudig hun eigen API-sleutels koppelen en direct toegang krijgen tot hun favoriete AI-modellen via een schone en intuïtieve interface, terwijl ze de volledige controle behouden over hun verbruik en kosten."
+				"description": "Een AI-chatplatform dat gebruikers volledige controle geeft over hun AI-ervaring. In plaats van terugkerende abonnementskosten te betalen, kunnen gebruikers eenvoudig hun eigen API-sleutels koppelen en direct toegang krijgen tot hun favoriete AI-modellen via een schone en intuïtieve interface, terwijl ze de volledige controle behouden over hun verbruik en kosten.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -109,7 +113,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Neem contact op",
@@ -144,8 +150,6 @@
 			"message": "Bericht",
 			"messagePlaceholder": "Vertel me over je project...",
 			"submit": "Bericht Verzenden",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Hệ thống quản lý học tập (LMS) thế hệ mới được thiết kế để thay đổi cách học của học sinh và cách giảng dạy của giáo viên. OptimoLMS tận dụng AI để tự động tóm tắt các tài liệu dài, trích xuất các khái niệm cốt lõi từ các bài thuyết trình, tạo tài liệu học tập cá nhân hóa và hỗ trợ tức thì bất cứ khi nào học sinh cần trợ giúp. Bằng cách giảm thời gian tìm kiếm nội dung và tăng mức độ tương tác, nó tạo ra một trải nghiệm học tập thông minh và hiệu quả hơn."
+				"description": "Hệ thống quản lý học tập (LMS) thế hệ mới được thiết kế để thay đổi cách học của học sinh và cách giảng dạy của giáo viên. OptimoLMS tận dụng AI để tự động tóm tắt các tài liệu dài, trích xuất các khái niệm cốt lõi từ các bài thuyết trình, tạo tài liệu học tập cá nhân hóa và hỗ trợ tức thì bất cứ khi nào học sinh cần trợ giúp. Bằng cách giảm thời gian tìm kiếm nội dung và tăng mức độ tương tác, nó tạo ra một trải nghiệm học tập thông minh và hiệu quả hơn.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Một nền tảng quản lý nhân sự và lực lượng lao động toàn diện, kết hợp các hoạt động quản trị nhân sự truyền thống với các tính năng CRM mạnh mẽ. Từ tiếp nhận nhân viên mới, theo dõi chấm công, quản lý tiền lương và đánh giá hiệu suất đến quản lý danh sách ứng viên, quy trình tuyển dụng và quản lý mối quan hệ khách hàng, nền tảng này tập trung hóa mọi khía cạnh của nhân sự vào một hệ sinh thái duy nhất."
+				"description": "Một nền tảng quản lý nhân sự và lực lượng lao động toàn diện, kết hợp các hoạt động quản trị nhân sự truyền thống với các tính năng CRM mạnh mẽ. Từ tiếp nhận nhân viên mới, theo dõi chấm công, quản lý tiền lương và đánh giá hiệu suất đến quản lý danh sách ứng viên, quy trình tuyển dụng và quản lý mối quan hệ khách hàng, nền tảng này tập trung hóa mọi khía cạnh của nhân sự vào một hệ sinh thái duy nhất.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Một nền tảng mạng xã hội cộng tác được xây dựng xung quanh những trải nghiệm chung. Người dùng có thể tạo các nhóm riêng tư hoặc công khai, nơi bạn bè, gia đình, đội ngũ hoặc cộng đồng có thể trò chuyện, chia sẻ phương tiện truyền thông và lưu giữ những kỷ niệm ý nghĩa nhất của họ ở một nơi. Moments biến các cuộc trò chuyện thành một dòng thời gian sống động về những trải nghiệm chung."
+				"description": "Một nền tảng mạng xã hội cộng tác được xây dựng xung quanh những trải nghiệm chung. Người dùng có thể tạo các nhóm riêng tư hoặc công khai, nơi bạn bè, gia đình, đội ngũ hoặc cộng đồng có thể trò chuyện, chia sẻ phương tiện truyền thông và lưu giữ những kỷ niệm ý nghĩa nhất của họ ở một nơi. Moments biến các cuộc trò chuyện thành một dòng thời gian sống động về những trải nghiệm chung.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Một nền tảng trò chuyện AI giúp người dùng kiểm soát hoàn toàn trải nghiệm AI của họ. Thay vì trả phí đăng ký định kỳ hàng tháng, người dùng chỉ cần kết nối các khóa API của riêng họ và truy cập ngay vào các mô hình AI yêu thích thông qua giao diện sạch sẽ và trực quan, đồng thời duy trì quyền sở hữu đối với mức độ sử dụng và chi phí của họ."
+				"description": "Một nền tảng trò chuyện AI giúp người dùng kiểm soát hoàn toàn trải nghiệm AI của họ. Thay vì trả phí đăng ký định kỳ hàng tháng, người dùng chỉ cần kết nối các khóa API của riêng họ và truy cập ngay vào các mô hình AI yêu thích thông qua giao diện sạch sẽ và trực quan, đồng thời duy trì quyền sở hữu đối với mức độ sử dụng và chi phí của họ.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Liên hệ",
@@ -140,8 +146,6 @@
 			"message": "Tin nhắn",
 			"messagePlaceholder": "Hãy cho tôi biết về dự án của bạn...",
 			"submit": "Gửi tin nhắn",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

@@ -17,10 +17,10 @@ const projectKeys = ["optimolms", "hrSoftware", "moments", "vaschat"] as const;
 type ProjectKey = (typeof projectKeys)[number];
 
 const projectAccents: Record<ProjectKey, string> = {
-	optimolms: "#1a73e8",
-	hrSoftware: "#1a73e8",
-	moments: "#1a73e8",
-	vaschat: "#1a73e8",
+	optimolms: "var(--c-accent)",
+	hrSoftware: "var(--c-accent)",
+	moments: "var(--c-accent)",
+	vaschat: "var(--c-accent)",
 };
 
 const projectTech: Record<ProjectKey, readonly string[]> = {
@@ -55,10 +55,12 @@ function ProjectScreenshot({
 
 function ProjectTab({
 	projectKey,
+	index,
 	isActive,
 	onSelect,
 }: {
 	projectKey: ProjectKey;
+	index: number;
 	isActive: boolean;
 	onSelect: () => void;
 }) {
@@ -74,25 +76,19 @@ function ProjectTab({
 			aria-controls={`panel-${projectKey}`}
 			tabIndex={isActive ? 0 : -1}
 			onClick={onSelect}
-			className={`group relative flex max-w-[10.5rem] min-w-[6.75rem] shrink-0 cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1.5 text-[0.8125rem] transition-all duration-150 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1a73e8] sm:max-w-[11.5rem] sm:min-w-[7.5rem] sm:px-3 sm:py-2 ${
+			className={`relative flex shrink-0 cursor-pointer items-center gap-2 border-b-2 px-3 py-3 text-[0.8125rem] transition-colors duration-150 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--c-focus)] sm:px-4 sm:py-3.5 ${
 				isActive
-					? "z-20 bg-[#1a73e8] font-medium text-white"
-					: "z-10 bg-transparent font-normal text-[#5f6368] hover:bg-[#f1f3f4] hover:text-[#202124] dark:text-[#9aa0a6] dark:hover:bg-white/10 dark:hover:text-white"
+					? "border-[var(--c-accent)] font-semibold text-[var(--c-ink)]"
+					: "border-transparent text-[var(--c-muted)] hover:border-[var(--c-line)] hover:text-[var(--c-ink)]"
 			}`}
 		>
 			<span
-				className={`flex size-6 shrink-0 items-center justify-center rounded-full text-[11px] font-medium ${
-					isActive
-						? "bg-white/20 text-white"
-						: "bg-[#f1f3f4] text-[#202124] dark:bg-white/10 dark:text-white"
-				}`}
+				className={`font-mono text-[10px] tabular-nums ${isActive ? "text-[var(--c-accent-ink)]" : "text-[var(--c-faint)]"}`}
 				aria-hidden
 			>
-				{title.charAt(0).toUpperCase()}
+				{String(index + 1).padStart(2, "0")}
 			</span>
-			<span className="min-w-0 flex-1 text-left leading-snug break-words tracking-[-0.01em]">
-				{title}
-			</span>
+			<span className="whitespace-nowrap tracking-[-0.01em]">{title}</span>
 		</button>
 	);
 }
@@ -100,12 +96,12 @@ function ProjectTab({
 function WindowControls() {
 	return (
 		<div
-			className="flex shrink-0 items-center gap-1.5 self-center pb-0.5 sm:gap-[5px]"
+			className="flex shrink-0 items-center gap-2 self-center pl-2 pr-3 sm:pr-4"
 			aria-hidden
 		>
-			<span className="size-2.5 rounded-full bg-[#ea4335] sm:size-[11px]" />
-			<span className="size-2.5 rounded-full bg-[#fbbc04] sm:size-[11px]" />
-			<span className="size-2.5 rounded-full bg-[#34a853] sm:size-[11px]" />
+			<span className="size-3 rounded-full bg-[#ff5f57] ring-1 ring-black/10 ring-inset" />
+			<span className="size-3 rounded-full bg-[#febc2e] ring-1 ring-black/10 ring-inset" />
+			<span className="size-3 rounded-full bg-[#28c840] ring-1 ring-black/10 ring-inset" />
 		</div>
 	);
 }
@@ -114,7 +110,24 @@ function ProjectPanel({ projectKey }: { projectKey: ProjectKey }) {
 	const t = useTranslations("projects");
 	const title = t(`items.${projectKey}.title`);
 	const description = t(`items.${projectKey}.description`);
+	const outcome = t(`items.${projectKey}.outcome`);
+	const askAbout = t("askAbout");
+	const askPrefill = t("askPrefill", { title });
 	const tech = projectTech[projectKey];
+
+	const handleAskClick = () => {
+		window.dispatchEvent(
+			new CustomEvent("contact-prefill", { detail: { message: askPrefill } }),
+		);
+		try {
+			localStorage.setItem(
+				"contact-draft",
+				JSON.stringify({ name: "", email: "", message: askPrefill }),
+			);
+		} catch {
+			// Storage full or blocked — the link still navigates.
+		}
+	};
 
 	return (
 		<motion.div
@@ -139,15 +152,38 @@ function ProjectPanel({ projectKey }: { projectKey: ProjectKey }) {
 					{description}
 				</p>
 
+				<p className="flex items-start gap-2 rounded-[3px] border-l-2 border-[var(--c-accent)] bg-[var(--c-accent-wash)] px-3.5 py-2.5 text-sm leading-relaxed text-[var(--c-accent-ink)]">
+					<span
+						className="symbol mt-0.5 shrink-0"
+						style={{ fontSize: 18 }}
+						aria-hidden
+					>
+						check
+					</span>
+					<span>{outcome}</span>
+				</p>
+
 				<div className="flex flex-wrap items-center gap-2 pt-1">
 					{tech.map((item) => (
 						<span
 							key={item}
-							className="code-chip inline-flex items-center px-2.5 py-1.5 font-mono text-[10px] tracking-wide text-muted-foreground sm:text-[11px]"
+							className="code-chip inline-flex items-center font-mono text-[11px] text-muted-foreground sm:text-xs"
 						>
 							{item}
 						</span>
 					))}
+				</div>
+
+				<div className="pt-1">
+					{/* biome-ignore lint/a11y/useValidAnchor: genuine navigation to #contact; onClick only prefills the draft */}
+					<a
+						href="#contact"
+						onClick={handleAskClick}
+						className="arrow-link text-sm font-medium text-[var(--c-accent)] hover:text-[var(--c-accent-ink)]"
+						aria-label={`${askAbout}: ${title}`}
+					>
+						{askAbout}
+					</a>
 				</div>
 			</div>
 		</motion.div>
@@ -188,20 +224,21 @@ export function ProjectsSection() {
 				</div>
 
 				<Reveal delay={0.12}>
-					<div className="feature-media group/panel overflow-hidden border border-border bg-card transition-all duration-150">
+					<div className="feature-media overflow-hidden border border-border bg-card leading-normal">
 						<div
 							role="tablist"
 							aria-label={t("label")}
 							aria-orientation="horizontal"
 							onKeyDown={handleTabListKeyDown}
-							className="flex items-end gap-2.5 px-3 py-2.5 sm:gap-3 sm:px-4 sm:py-3"
+							className="flex items-end border-b border-border px-2 sm:px-4"
 						>
 							<WindowControls />
-							<div className="flex min-w-0 flex-1 items-end gap-0.5 overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] sm:gap-1 [&::-webkit-scrollbar]:hidden">
-								{projectKeys.map((key) => (
+							<div className="-mb-px flex min-w-0 flex-1 items-end overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] sm:gap-1 [&::-webkit-scrollbar]:hidden">
+								{projectKeys.map((key, index) => (
 									<ProjectTab
 										key={key}
 										projectKey={key}
+										index={index}
 										isActive={activeKey === key}
 										onSelect={() => setActiveKey(key)}
 									/>

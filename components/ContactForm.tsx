@@ -3,8 +3,8 @@
 import Script from "next/script";
 import { useTranslations } from "next-intl";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { validateContactInput } from "@/lib/contact-validation";
 import { useTheme } from "@/hooks/useTheme";
+import { validateContactInput } from "@/lib/contact-validation";
 
 type TurnstileApi = {
 	render: (
@@ -128,6 +128,23 @@ export function ContactForm({
 			// Storage full or blocked — the form still works.
 		}
 	}, [name, email, message, draftLoaded, status]);
+
+	useEffect(() => {
+		const onPrefill = (event: Event) => {
+			const detail = (event as CustomEvent<{ message?: string }>).detail;
+			const next = typeof detail?.message === "string" ? detail.message : "";
+			if (!next) return;
+			setSubmittedMessage(null);
+			setErrorKey(null);
+			setStatus("idle");
+			setMessage(next);
+			document
+				.getElementById("message")
+				?.scrollIntoView({ behavior: "smooth", block: "center" });
+		};
+		window.addEventListener("contact-prefill", onPrefill);
+		return () => window.removeEventListener("contact-prefill", onPrefill);
+	}, []);
 
 	useEffect(() => {
 		if (!turnstileSiteKey) {
@@ -294,7 +311,7 @@ export function ContactForm({
 			>
 				<div className="flex items-center gap-3">
 					<span
-						className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[#188038] text-white"
+						className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[var(--c-ink)] text-[var(--c-accent-contrast)]"
 						aria-hidden
 					>
 						<span className="symbol" style={{ fontSize: 20 }}>
@@ -305,7 +322,6 @@ export function ContactForm({
 						<p className="text-[15px] font-medium tracking-[-0.01em] text-foreground">
 							{t("successTitle")}
 						</p>
-						<p className="text-sm text-muted-foreground">{t("success")}</p>
 					</div>
 				</div>
 
@@ -316,7 +332,7 @@ export function ContactForm({
 					<blockquote className="whitespace-pre-wrap break-words text-muted-foreground">
 						{submittedMessage.message}
 					</blockquote>
-					<figcaption className="mt-2 truncate text-xs text-muted-foreground">
+					<figcaption className="mt-2 break-words text-xs text-muted-foreground">
 						{submittedMessage.name}, {submittedMessage.email}
 					</figcaption>
 				</figure>
@@ -350,18 +366,20 @@ export function ContactForm({
 						>
 							{t("name")}
 						</label>
-						<input
-							id="name"
-							name="name"
-							type="text"
-							required
-							minLength={2}
-							value={name}
-							onChange={(event) => setName(event.target.value)}
-							disabled={isSubmitting}
-							placeholder={t("namePlaceholder")}
-							className={inputClassName}
-						/>
+						<span className="hex-field">
+							<input
+								id="name"
+								name="name"
+								type="text"
+								required
+								minLength={2}
+								value={name}
+								onChange={(event) => setName(event.target.value)}
+								disabled={isSubmitting}
+								placeholder={t("namePlaceholder")}
+								className={inputClassName}
+							/>
+						</span>
 					</div>
 					<div>
 						<label
@@ -370,17 +388,19 @@ export function ContactForm({
 						>
 							{t("email")}
 						</label>
-						<input
-							id="email"
-							name="email"
-							type="email"
-							required
-							value={email}
-							onChange={(event) => setEmail(event.target.value)}
-							disabled={isSubmitting}
-							placeholder={t("emailPlaceholder")}
-							className={inputClassName}
-						/>
+						<span className="hex-field">
+							<input
+								id="email"
+								name="email"
+								type="email"
+								required
+								value={email}
+								onChange={(event) => setEmail(event.target.value)}
+								disabled={isSubmitting}
+								placeholder={t("emailPlaceholder")}
+								className={inputClassName}
+							/>
+						</span>
 					</div>
 				</div>
 
@@ -397,19 +417,21 @@ export function ContactForm({
 							{t("wordCount", { count: wordCount })}
 						</span>
 					</div>
-					<textarea
-						id="message"
-						name="message"
-						required
-						rows={4}
-						minLength={10}
-						value={message}
-						onChange={(event) => setMessage(event.target.value)}
-						disabled={isSubmitting}
-						placeholder={t("messagePlaceholder")}
-						className={`${inputClassName} resize-none rounded-2xl`}
-						aria-describedby="message-count"
-					/>
+					<span className="hex-field">
+						<textarea
+							id="message"
+							name="message"
+							required
+							rows={4}
+							minLength={10}
+							value={message}
+							onChange={(event) => setMessage(event.target.value)}
+							disabled={isSubmitting}
+							placeholder={t("messagePlaceholder")}
+							className={`${inputClassName} resize-none`}
+							aria-describedby="message-count"
+						/>
+					</span>
 				</div>
 
 				{/* Mounted only when a site key is configured; unmounted with

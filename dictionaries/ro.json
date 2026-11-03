@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Un sistem de management al învățării (LMS) de generație următoare, conceput pentru a transforma modul în care studenții învață și profesorii predau. OptimoLMS folosește inteligența artificială pentru a rezuma automat documente lungi, a extrage concepte-cheie din prezentări, a genera materiale de învățare personalizate și a oferi asistență instantanee ori de câte ori studenții au nevoie de ajutor. Prin reducerea timpului petrecut cu căutarea conținutului și creșterea implicării, acesta creează o experiență de învățare mai inteligentă și mai eficientă atât pentru profesori, cât și pentru cursanți."
+				"description": "Un sistem de management al învățării (LMS) de generație următoare, conceput pentru a transforma modul în care studenții învață și profesorii predau. OptimoLMS folosește inteligența artificială pentru a rezuma automat documente lungi, a extrage concepte-cheie din prezentări, a genera materiale de învățare personalizate și a oferi asistență instantanee ori de câte ori studenții au nevoie de ajutor. Prin reducerea timpului petrecut cu căutarea conținutului și creșterea implicării, acesta creează o experiență de învățare mai inteligentă și mai eficientă atât pentru profesori, cât și pentru cursanți.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "O platformă cuprinzătoare de management al resurselor umane și al forței de muncă, ce combină operațiunile tradiționale de resurse umane cu capacități puternice de CRM. De la integrarea angajaților, urmărirea prezenței, gestionarea salarizării și evaluările de performanță, până la fluxurile de recrutare și gestionarea relațiilor cu clienții, platforma centralizează fiecare aspect al resurselor umane într-un singur ecosistem. Concepută pentru a eficientiza operațiunile, a îmbunătăți productivitatea echipei și a oferi perspective acționabile prin analize în timp real și automatizare."
+				"description": "O platformă cuprinzătoare de management al resurselor umane și al forței de muncă, ce combină operațiunile tradiționale de resurse umane cu capacități puternice de CRM. De la integrarea angajaților, urmărirea prezenței, gestionarea salarizării și evaluările de performanță, până la fluxurile de recrutare și gestionarea relațiilor cu clienții, platforma centralizează fiecare aspect al resurselor umane într-un singur ecosistem. Concepută pentru a eficientiza operațiunile, a îmbunătăți productivitatea echipei și a oferi perspective acționabile prin analize în timp real și automatizare.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "O platformă socială de colaborare construită în jurul experiențelor comune. Utilizatorii pot crea grupuri private sau publice unde prietenii, familiile, echipele sau comunitățile pot discuta, partaja conținut media și își pot păstra cele mai semnificative amintiri într-un singur loc. Fie că este vorba despre documentarea călătoriilor, evenimentelor, reperelor importante sau a vieții de zi cu zi, Moments transformă conversațiile într-o cronologie vie a experiențelor împărtășite, care pot fi revizitate și celebrate împreună."
+				"description": "O platformă socială de colaborare construită în jurul experiențelor comune. Utilizatorii pot crea grupuri private sau publice unde prietenii, familiile, echipele sau comunitățile pot discuta, partaja conținut media și își pot păstra cele mai semnificative amintiri într-un singur loc. Fie că este vorba despre documentarea călătoriilor, evenimentelor, reperelor importante sau a vieții de zi cu zi, Moments transformă conversațiile într-o cronologie vie a experiențelor împărtășite, care pot fi revizitate și celebrate împreună.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "O platformă de chat AI care oferă utilizatorilor control complet asupra experienței lor cu inteligența artificială. În loc să plătească taxe de abonament recurente, utilizatorii își pot conecta pur și simplu propriile chei API și pot accesa instantaneu modelele AI preferate printr-o interfață curată și intuitivă. VasChat acceptă mai mulți furnizori și modele, permițând utilizatorilor să compare răspunsurile, să gestioneze conversațiile și să utilizeze capacități avansate de AI, menținând în același timp controlul total asupra utilizării și costurilor lor."
+				"description": "O platformă de chat AI care oferă utilizatorilor control complet asupra experienței lor cu inteligența artificială. În loc să plătească taxe de abonament recurente, utilizatorii își pot conecta pur și simplu propriile chei API și pot accesa instantaneu modelele AI preferate printr-o interfață curată și intuitivă. VasChat acceptă mai mulți furnizori și modele, permițând utilizatorilor să compare răspunsurile, să gestioneze conversațiile și să utilizeze capacități avansate de AI, menținând în același timp controlul total asupra utilizării și costurilor lor.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -109,7 +113,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Contactează-mă",
@@ -144,8 +150,6 @@
 			"message": "Mesaj",
 			"messagePlaceholder": "Spune-mi despre proiectul tău...",
 			"submit": "Trimite Mesaj",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Öğrencilerin öğrenme, eğitmenlerin ise öğretme biçimini dönüştürmek için tasarlanmış yeni nesil bir Öğrenme Yönetim Sistemi (LMS). OptimoLMS, uzun dokümanları otomatik olarak özetlemek, sunumlardan anahtar kavramları çıkarmak, kişiselleştirilmiş öğrenme materyalleri oluşturmak ve öğrencilerin yardıma ihtiyaç duyduğu her an anında destek sağlamak için yapay zekadan yararlanır. İçerik aramakla harcanan zamanı azaltıp etkileşimi artırarak hem öğretmenler hem de öğrenciler için daha akıllı ve verimli bir öğrenme deneyimi sunar."
+				"description": "Öğrencilerin öğrenme, eğitmenlerin ise öğretme biçimini dönüştürmek için tasarlanmış yeni nesil bir Öğrenme Yönetim Sistemi (LMS). OptimoLMS, uzun dokümanları otomatik olarak özetlemek, sunumlardan anahtar kavramları çıkarmak, kişiselleştirilmiş öğrenme materyalleri oluşturmak ve öğrencilerin yardıma ihtiyaç duyduğu her an anında destek sağlamak için yapay zekadan yararlanır. İçerik aramakla harcanan zamanı azaltıp etkileşimi artırarak hem öğretmenler hem de öğrenciler için daha akıllı ve verimli bir öğrenme deneyimi sunar.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Geleneksel İK operasyonlarını güçlü CRM yetenekleriyle birleştiren kapsamlı bir insan kaynakları ve iş gücü yönetim platformu. İşe alım süreçleri, devamlılık takibi, bordro yönetimi ve performans değerlendirmelerinden aday havuzlarına, işe alım iş akışlarına ve müşteri ilişkileri yönetimine kadar platform, İK'nın her yönünü tek bir ekosistemde merkezileştirir. Operasyonları kolaylaştırmak, takım üretkenliğini artırmak ve gerçek zamanlı analitik ile otomasyon aracılığıyla uygulanabilir içgörüler sağlamak için tasarlanmıştır."
+				"description": "Geleneksel İK operasyonlarını güçlü CRM yetenekleriyle birleştiren kapsamlı bir insan kaynakları ve iş gücü yönetim platformu. İşe alım süreçleri, devamlılık takibi, bordro yönetimi ve performans değerlendirmelerinden aday havuzlarına, işe alım iş akışlarına ve müşteri ilişkileri yönetimine kadar platform, İK'nın her yönünü tek bir ekosistemde merkezileştirir. Operasyonları kolaylaştırmak, takım üretkenliğini artırmak ve gerçek zamanlı analitik ile otomasyon aracılığıyla uygulanabilir içgörüler sağlamak için tasarlanmıştır.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Paylaşılan deneyimler etrafında kurulmuş ortaklaşa bir sosyal platform. Kullanıcılar; arkadaşları, aileleri, takımları veya toplulukları ile mesajlaşabilecekleri, medya paylaşabilecekleri ve en anlamlı anılarını tek bir yerde saklayabilecekleri gizli veya açık gruplar oluşturabilirler. Seyahatleri, etkinlikleri, dönüm noktalarını veya günlük hayatı belgelerken Moments, konuşmaları birlikte yeniden ziyaret edilebilecek ve kutlanabilecek canlı bir paylaşılan deneyimler zaman tüneline dönüştürür."
+				"description": "Paylaşılan deneyimler etrafında kurulmuş ortaklaşa bir sosyal platform. Kullanıcılar; arkadaşları, aileleri, takımları veya toplulukları ile mesajlaşabilecekleri, medya paylaşabilecekleri ve en anlamlı anılarını tek bir yerde saklayabilecekleri gizli veya açık gruplar oluşturabilirler. Seyahatleri, etkinlikleri, dönüm noktalarını veya günlük hayatı belgelerken Moments, konuşmaları birlikte yeniden ziyaret edilebilecek ve kutlanabilecek canlı bir paylaşılan deneyimler zaman tüneline dönüştürür.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Kullanıcılara yapay zeka deneyimleri üzerinde tam kontrol sağlayan bir yapay zeka sohbet platformu. Kullanıcılar, tekrarlayan abonelik ücretleri ödemek yerine kendi API anahtarlarını bağlayarak temiz ve sezgisel bir arayüz üzerinden favori yapay zeka modellerine anında erişebilirler. VasChat, birden fazla sağlayıcıyı ve modeli destekleyerek kullanıcıların yanıtları karşılaştırmasına, konuşmaları yönetmesine ve kullanım ile maliyetlerin sahipliğini korurken gelişmiş yapay zeka yeteneklerinden yararlanmasına olanak tanır."
+				"description": "Kullanıcılara yapay zeka deneyimleri üzerinde tam kontrol sağlayan bir yapay zeka sohbet platformu. Kullanıcılar, tekrarlayan abonelik ücretleri ödemek yerine kendi API anahtarlarını bağlayarak temiz ve sezgisel bir arayüz üzerinden favori yapay zeka modellerine anında erişebilirler. VasChat, birden fazla sağlayıcıyı ve modeli destekleyerek kullanıcıların yanıtları karşılaştırmasına, konuşmaları yönetmesine ve kullanım ile maliyetlerin sahipliğini korurken gelişmiş yapay zeka yeteneklerinden yararlanmasına olanak tanır.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "İletişime geçin",
@@ -140,8 +146,6 @@
 			"message": "Mesaj",
 			"messagePlaceholder": "Bana projenizden bahsedin...",
 			"submit": "Mesajı Gönder",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

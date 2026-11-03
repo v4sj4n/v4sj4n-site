@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Um sistema de gestão de aprendizagem (LMS) de última geração projetado para transformar a maneira como os alunos aprendem e os educadores ensinam. O OptimoLMS aproveita a IA para resumir automaticamente documentos longos, extrair conceitos-chave de apresentações, gerar materiais de aprendizagem personalizados e fornecer assistência instantânea sempre que os alunos precisarem de ajuda. Ao reduzir o tempo gasto na busca de conteúdo e aumentar o engajamento, ele cria uma experiência de aprendimento mais inteligente e eficiente."
+				"description": "Um sistema de gestão de aprendizagem (LMS) de última geração projetado para transformar a maneira como os alunos aprendem e os educadores ensinam. O OptimoLMS aproveita a IA para resumir automaticamente documentos longos, extrair conceitos-chave de apresentações, gerar materiais de aprendizagem personalizados e fornecer assistência instantânea sempre que os alunos precisarem de ajuda. Ao reduzir o tempo gasto na busca de conteúdo e aumentar o engajamento, ele cria uma experiência de aprendimento mais inteligente e eficiente.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Uma plataforma abrangente de gestão de RH e força de trabalho que combina operações tradicionais de RH com poderosos recursos de CRM. Desde a integração de funcionários, acompanhamento de assiduidade, gestão de folha de pagamento e avaliações de desempenho até pipelines de candidatos, fluxos de trabalho de recrutamento e gestão de relacionamento com clientes, a plataforma centraliza todos os aspectos dos recursos humanos em um único ecossistema."
+				"description": "Uma plataforma abrangente de gestão de RH e força de trabalho que combina operações tradicionais de RH com poderosos recursos de CRM. Desde a integração de funcionários, acompanhamento de assiduidade, gestão de folha de pagamento e avaliações de desempenho até pipelines de candidatos, fluxos de trabalho de recrutamento e gestão de relacionamento com clientes, a plataforma centraliza todos os aspectos dos recursos humanos em um único ecossistema.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Uma plataforma social colaborativa construída em torno de experiências compartilhadas. Os usuários podem criar grupos privados ou públicos onde amigos, famílias ou equipes podem conversar, compartilhar mídias e preservar suas memórias mais significativas em um só lugar. O Moments transforma conversas em uma linha do tempo viva de experiências compartilhadas."
+				"description": "Uma plataforma social colaborativa construída em torno de experiências compartilhadas. Os usuários podem criar grupos privados ou públicos onde amigos, famílias ou equipes podem conversar, compartilhar mídias e preservar suas memórias mais significativas em um só lugar. O Moments transforma conversas em uma linha do tempo viva de experiências compartilhadas.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Uma plataforma de chat de IA que dá aos usuários controle total sobre sua experiência com inteligência artificial. Em vez de pagar taxas de assinatura recorrentes, os usuários podem simplesmente conectar suas próprias chaves API e acessar instantaneamente seus modelos de IA favoritos por meio de uma interface limpa e intuitiva, mantendo a propriedade de seu uso e custos."
+				"description": "Uma plataforma de chat de IA que dá aos usuários controle total sobre sua experiência com inteligência artificial. Em vez de pagar taxas de assinatura recorrentes, os usuários podem simplesmente conectar suas próprias chaves API e acessar instantaneamente seus modelos de IA favoritos por meio de uma interface limpa e intuitiva, mantendo a propriedade de seu uso e custos.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -109,7 +113,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Entre em contato",
@@ -144,8 +150,6 @@
 			"message": "Mensagem",
 			"messagePlaceholder": "Fale-me sobre o seu projeto...",
 			"submit": "Enviar Mensagem",
-			"consent": "Concordo em ser contactado sobre o meu pedido.",
-			"consentRequired": "Marque a caixa para continuar.",
 			"submitting": "A enviar...",
 			"success": "Mensagem enviada! Responderei em 24 horas.",
 			"error": "Algo correu mal. Tente novamente.",

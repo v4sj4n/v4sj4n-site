@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Neste generasjons læringsplattform (LMS) designet for å transformere måten studenter lærer og lærere underviser på. OptimoLMS bruker AI til å automatisk oppsummere lange dokumenter, hente ut kjernekonsepter fra presentasjoner, generere tilpasset studiemateriale og gi umiddelbar hjelp når studenter trenger det. Ved å redusere tiden som brukes på å lete etter innhold, skapes en mer intelligent og effektiv læringsopplevelse."
+				"description": "Neste generasjons læringsplattform (LMS) designet for å transformere måten studenter lærer og lærere underviser på. OptimoLMS bruker AI til å automatisk oppsummere lange dokumenter, hente ut kjernekonsepter fra presentasjoner, generere tilpasset studiemateriale og gi umiddelbar hjelp når studenter trenger det. Ved å redusere tiden som brukes på å lete etter innhold, skapes en mer intelligent og effektiv læringsopplevelse.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "En omfattende HR- og personaladministrasjonsplattform som kombinerer tradisjonelle HR-prosesser med kraftfulle CRM-funksjoner. Fra onboarding, fraværssporing, lønnshåndtering og medarbeidersamtaler til kandidatpipelines, rekrutteringsflyt og kundeoppfølging, plattformen sentraliserer alle aspekter av HR i ett felles økosystem."
+				"description": "En omfattende HR- og personaladministrasjonsplattform som kombinerer tradisjonelle HR-prosesser med kraftfulle CRM-funksjoner. Fra onboarding, fraværssporing, lønnshåndtering og medarbeidersamtaler til kandidatpipelines, rekrutteringsflyt og kundeoppfølging, plattformen sentraliserer alle aspekter av HR i ett felles økosystem.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "En samhandlingplattform bygget rundt delte opplevelser. Brukere kan opprette private eller offentlige grupper der venner, familier eller team kan chatte, dele medier og bevare sine mest meningsfulle minner på ett sted. Moments forvandler samtaler til en levende tidslinje av delte opplevelser."
+				"description": "En samhandlingplattform bygget rundt delte opplevelser. Brukere kan opprette private eller offentlige grupper der venner, familier eller team kan chatte, dele medier og bevare sine mest meningsfulle minner på ett sted. Moments forvandler samtaler til en levende tidslinje av delte opplevelser.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "En AI-chattplattform som gir brukere fullstendig kontroll over sin AI-opplevelse. I stedet for å betale repeterende abonnementsavgifter, kan brukere enkelt koble til sine egne API-nøkler og umiddelbart få tilgang til sine favoritt-AI-modeller via et rent og intuitivt grensesnitt, med fullt eierskap over eget forbruk og kostnader."
+				"description": "En AI-chattplattform som gir brukere fullstendig kontroll over sin AI-opplevelse. I stedet for å betale repeterende abonnementsavgifter, kan brukere enkelt koble til sine egne API-nøkler og umiddelbart få tilgang til sine favoritt-AI-modeller via et rent og intuitivt grensesnitt, med fullt eierskap over eget forbruk og kostnader.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Ta kontakt",
@@ -140,8 +146,6 @@
 			"message": "Melding",
 			"messagePlaceholder": "Fortell meg om prosjektet ditt...",
 			"submit": "Send melding",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

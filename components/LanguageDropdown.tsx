@@ -106,7 +106,7 @@ export function LanguageDropdown({ currentLocale }: Props) {
 				aria-expanded={isOpen}
 				aria-haspopup="listbox"
 				aria-label={`Change language, current is ${current.name}`}
-				className="nav-button flex h-10 items-center justify-center gap-2 px-4 text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]"
+				className="nav-button flex h-10 items-center justify-center gap-2 px-4 text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--c-accent)]"
 			>
 				<span className="symbol" style={{ fontSize: 20 }} aria-hidden="true">
 					language
@@ -134,12 +134,12 @@ export function LanguageDropdown({ currentLocale }: Props) {
 						animate={{ opacity: 1, scale: 1, y: 0 }}
 						exit={{ opacity: 0, scale: 0.95, y: -4 }}
 						transition={appleSpringSnappy}
-						className="absolute right-0 top-full z-50 mt-2 w-60 overflow-hidden rounded-2xl border border-[#e8eaed] bg-white p-1.5 shadow-[0_1px_3px_rgba(60,64,67,.3)] backdrop-blur-xl dark:border-white/10 dark:bg-[#2f3034]"
+						className="absolute right-0 top-full z-50 mt-2 w-60 overflow-hidden rounded-2xl border border-[var(--c-line)] bg-[var(--c-main)] p-1.5 shadow-[0_1px_3px_rgba(22,56,44,0.18)] backdrop-blur-xl dark:border-white/10 dark:bg-[var(--c-card)]"
 						role="listbox"
 						aria-label="Select language"
 					>
-						<div className="mb-1 flex items-center justify-between border-b border-[#e8eaed] py-1 pr-1 pl-3 dark:border-white/10">
-							<span className="py-1 text-[12px] font-medium uppercase tracking-[0.08em] text-[#5f6368] dark:text-[#9aa0a6]">
+						<div className="mb-1 flex items-center justify-between border-b border-[var(--c-line)] py-1 pr-1 pl-3 dark:border-white/10">
+							<span className="py-1 text-[12px] font-medium uppercase tracking-[0.08em] text-[var(--c-muted)] dark:text-[var(--c-muted)]">
 								Languages ({LOCALES.length})
 							</span>
 							<button
@@ -150,7 +150,7 @@ export function LanguageDropdown({ currentLocale }: Props) {
 								}}
 								aria-expanded={searchOpen}
 								aria-label={searchOpen ? "Close search" : "Search languages"}
-								className="flex size-8 items-center justify-center rounded-full text-[#5f6368] transition-all duration-150 hover:bg-[#f1f3f4] hover:text-[#202124] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8] dark:text-[#9aa0a6] dark:hover:bg-white/10 dark:hover:text-white"
+								className="flex size-8 items-center justify-center rounded-full text-[var(--c-muted)] transition-all duration-150 hover:bg-[var(--c-card-high)] hover:text-[var(--c-ink)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--c-accent)] dark:text-[var(--c-muted)] dark:hover:bg-white/10 dark:hover:text-[var(--c-ink)]"
 							>
 								<span
 									className="symbol"
@@ -172,20 +172,20 @@ export function LanguageDropdown({ currentLocale }: Props) {
 									className="overflow-hidden"
 								>
 									<div className="p-1.5 pb-0.5">
-										<label className="flex items-center gap-2 rounded-lg border border-[#dadce0] bg-white px-3 py-2 transition-all duration-150 focus-within:border-[#1a73e8] focus-within:shadow-[0_0_0_2px_#1a73e8] dark:border-white/20 dark:bg-white/5">
+										<label className="flex items-center gap-2 rounded-lg border border-[var(--c-line-strong)] bg-[var(--c-card)] px-3 py-2 transition-all duration-150 focus-within:border-[var(--c-accent)] focus-within:shadow-[0_0_0_2px_var(--c-accent)] dark:border-white/20 dark:bg-[var(--c-card-high)]">
 											<span className="sr-only">Search languages</span>
 											<input
 												value={query}
 												onChange={(e) => setQuery(e.target.value)}
 												placeholder="Search languages"
-												className="w-full bg-transparent text-sm text-[#202124] placeholder:text-[#5f6368] focus:outline-none dark:text-white dark:placeholder:text-[#9aa0a6]"
+												className="w-full bg-transparent text-sm text-[var(--c-ink)] placeholder:text-[var(--c-muted)] focus:outline-none dark:text-[var(--c-ink)] dark:placeholder:text-[var(--c-muted)]"
 											/>
 											{query ? (
 												<button
 													type="button"
 													onClick={() => setQuery("")}
 													aria-label="Clear search"
-													className="flex shrink-0 items-center justify-center rounded-full p-0.5 text-[#5f6368] transition-colors duration-150 hover:text-[#202124] dark:text-[#9aa0a6] dark:hover:text-white"
+													className="flex shrink-0 items-center justify-center rounded-full p-0.5 text-[var(--c-muted)] transition-colors duration-150 hover:text-[var(--c-ink)] dark:text-[var(--c-muted)] dark:hover:text-[var(--c-ink)]"
 												>
 													<span
 														className="symbol"
@@ -207,7 +207,7 @@ export function LanguageDropdown({ currentLocale }: Props) {
 							className="scrollbar-thin max-h-60 space-y-0.5 overflow-y-auto p-1.5"
 						>
 							{visibleLocales.length === 0 ? (
-								<p className="px-3 py-6 text-center text-sm text-[#5f6368] dark:text-[#9aa0a6]">
+								<p className="px-3 py-6 text-center text-sm text-[var(--c-muted)] dark:text-[var(--c-muted)]">
 									No languages found
 								</p>
 							) : (
@@ -221,23 +221,23 @@ export function LanguageDropdown({ currentLocale }: Props) {
 											role="option"
 											aria-selected={isSelected}
 											onClick={() => handleSelect(l.code)}
-											className={`flex w-full items-center justify-between gap-2 rounded-full px-3 py-2 text-left text-[14px] transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8] ${
+											className={`flex w-full items-center justify-between gap-2 rounded-full px-3 py-2 text-left text-[14px] transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--c-accent)] ${
 												isSelected
-													? "bg-[#e8f0fe] font-medium text-[#1a73e8] dark:bg-[#1a73e8]/20 dark:text-[#8ab4f8]"
-													: "font-normal text-[#3c4043] hover:bg-[#f1f3f4] hover:text-[#202124] dark:text-[#e8eaed] dark:hover:bg-white/10 dark:hover:text-white"
+													? "bg-[var(--c-accent-wash)] font-medium text-[var(--c-accent)] dark:bg-[var(--c-accent)]/20 dark:text-[var(--c-accent-glow)]"
+													: "font-normal text-[var(--c-body)] hover:bg-[var(--c-card-high)] hover:text-[var(--c-ink)] dark:text-[var(--c-ink)] dark:hover:bg-white/10 dark:hover:text-[var(--c-ink)]"
 											}`}
 										>
 											<span className="flex min-w-0 items-baseline gap-2">
 												<span className="truncate font-medium">
 													{l.nativeName}
 												</span>
-												<span className="shrink-0 text-[12px] text-[#5f6368] dark:text-[#9aa0a6]">
+												<span className="shrink-0 text-[12px] text-[var(--c-muted)] dark:text-[var(--c-muted)]">
 													{l.name}
 												</span>
 											</span>
 											{isSelected && (
 												<span
-													className="symbol shrink-0 text-[#1a73e8] dark:text-[#8ab4f8]"
+													className="symbol shrink-0 text-[var(--c-accent)] dark:text-[var(--c-accent-glow)]"
 													style={{ fontSize: 18 }}
 													aria-hidden="true"
 												>

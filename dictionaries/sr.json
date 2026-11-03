@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Sistem za upravljanje učenjem (LMS) sledeće generacije, dizajniran da transformiše način na koji studenti uče i profesori predaju. OptimoLMS koristi veštačku inteligenciju za automatsko sumiranje dugih dokumenata, izdvajanje ključnih koncepata iz prezentacija, generisanje personalizovanih materijala za učenje i pružanje trenutne pomoći studentima kada im je potrebna. Smanjenjem vremena provedenog u potrazi za sadržajem i povećanjem angažovanja, stvara pametnije i efikasnije iskustvo učenja."
+				"description": "Sistem za upravljanje učenjem (LMS) sledeće generacije, dizajniran da transformiše način na koji studenti uče i profesori predaju. OptimoLMS koristi veštačku inteligenciju za automatsko sumiranje dugih dokumenata, izdvajanje ključnih koncepata iz prezentacija, generisanje personalizovanih materijala za učenje i pružanje trenutne pomoći studentima kada im je potrebna. Smanjenjem vremena provedenog u potrazi za sadržajem i povećanjem angažovanja, stvara pametnije i efikasnije iskustvo učenja.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Sveobuhvatna platforma za upravljanje ljudskim resursima i radnom snagom koja kombinuje tradicionalne HR operacije sa moćnim CRM mogućnostima. Od uvođenja zaposlenih u posao, praćenja prisustva, upravljanja platama i pregleda učinka, do selekcije kandidata, procesa zapošljavanja i upravljanja odnosima sa klijentima, platforma centralizuje svaki aspekt ljudskih resursa u jedan ekosistem."
+				"description": "Sveobuhvatna platforma za upravljanje ljudskim resursima i radnom snagom koja kombinuje tradicionalne HR operacije sa moćnim CRM mogućnostima. Od uvođenja zaposlenih u posao, praćenja prisustva, upravljanja platama i pregleda učinka, do selekcije kandidata, procesa zapošljavanja i upravljanja odnosima sa klijentima, platforma centralizuje svaki aspekt ljudskih resursa u jedan ekosistem.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Zajednička društvena platforma izgrađena oko deljenih iskustava. Korisnici mogu da kreiraju privatne ili javne grupe u kojima prijatelji, porodice ili timovi mogu da četuju, dele medije i čuvaju svoje najznačajnije uspomene na jednom mestu. Moments pretvara razgovore u živu hronologiju deljenih iskustava."
+				"description": "Zajednička društvena platforma izgrađena oko deljenih iskustava. Korisnici mogu da kreiraju privatne ili javne grupe u kojima prijatelji, porodice ili timovi mogu da četuju, dele medije i čuvaju svoje najznačajnije uspomene na jednom mestu. Moments pretvara razgovore u živu hronologiju deljenih iskustava.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "AI platforma za čet koja korisnicima daje potpunu kontrolu nad njihovim AI iskustvom. Umesto plaćanja periodičnih pretplata, korisnici mogu jednostavno da povežu sopstvene API ključeve i trenutno pristupe omiljenim AI modelima kroz čist i intuitivan interfejs, zadržavajući vlasništvo nad svojom potrošnjom i troškovima."
+				"description": "AI platforma za čet koja korisnicima daje potpunu kontrolu nad njihovim AI iskustvom. Umesto plaćanja periodičnih pretplata, korisnici mogu jednostavno da povežu sopstvene API ključeve i trenutno pristupe omiljenim AI modelima kroz čist i intuitivan interfejs, zadržavajući vlasništvo nad svojom potrošnjom i troškovima.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -113,7 +117,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Stupite u kontakt",
@@ -148,8 +154,6 @@
 			"message": "Poruka",
 			"messagePlaceholder": "Recite mi nešto o vašem projektu...",
 			"submit": "Pošalji poruku",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

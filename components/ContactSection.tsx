@@ -98,18 +98,32 @@ export function ContactSection() {
 					</div>
 
 					<Reveal delay={0.16}>
-						<Stagger className="flex flex-row items-stretch gap-3">
+						<Stagger className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
 							{channels.map(({ key, href, icon: Icon }) => (
-								<StaggerItem key={key} className="flex-1">
+								<StaggerItem key={key} className="min-w-0">
 									<a
 										href={href}
 										target={key === "email" ? undefined : "_blank"}
 										rel={key === "email" ? undefined : "noopener noreferrer"}
-										aria-label={t(`channels.${key}.label`)}
-										title={t(`channels.${key}.label`)}
-										className="contact-channel contact-channel-icon group flex h-12 w-full items-center justify-center active:scale-[0.98]"
+										aria-label={`${t(`channels.${key}.label`)} — ${t(`channels.${key}.description`)}`}
+										className="contact-channel contact-channel-icon group flex h-full w-full items-center gap-3 px-4 py-3 text-left active:scale-[0.98]"
 									>
 										<Icon className="size-5 shrink-0 text-muted-foreground transition-colors duration-150 group-hover:text-foreground" />
+										<span className="min-w-0 flex-1">
+											<span className="block truncate text-sm font-medium text-foreground">
+												{t(`channels.${key}.label`)}
+											</span>
+											<span className="hidden truncate text-xs text-muted-foreground sm:block">
+												{t(`channels.${key}.description`)}
+											</span>
+										</span>
+										<span
+											className="symbol shrink-0 text-muted-foreground/60 dark:text-[var(--c-muted)] transition-colors duration-150 group-hover:text-foreground"
+											style={{ fontSize: 18 }}
+											aria-hidden
+										>
+											arrow_outward
+										</span>
 									</a>
 								</StaggerItem>
 							))}
@@ -129,12 +143,6 @@ export function ContactSection() {
 								>
 									{formSent ? t("form.successTitle") : t("form.heading")}
 								</h3>
-								<p
-									role={formSent ? "status" : undefined}
-									className="mt-1 max-w-[68ch] text-pretty text-sm text-muted-foreground"
-								>
-									{formSent ? t("form.success") : t("form.subheading")}
-								</p>
 							</div>
 							<ContactForm onSuccessChange={setFormSent} />
 						</div>

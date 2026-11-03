@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Un sistema de gestión de aprendizaje (LMS) de próxima generación diseñado para transformar la forma en que los estudiantes aprenden y los educadores enseñan. OptimoLMS aprovecha la IA para resumir automáticamente documentos extensos, extraer conceptos clave de presentaciones, generar materiales de aprendizaje personalizados y brindar asistencia instantánea siempre que los estudiantes lo necesiten. Al reducir el tiempo dedicado a buscar contenido y aumentar la participación, crea una experiencia de aprendizaje más inteligente y eficiente."
+				"description": "Un sistema de gestión de aprendizaje (LMS) de próxima generación diseñado para transformar la forma en que los estudiantes aprenden y los educadores enseñan. OptimoLMS aprovecha la IA para resumir automáticamente documentos extensos, extraer conceptos clave de presentaciones, generar materiales de aprendizaje personalizados y brindar asistencia instantánea siempre que los estudiantes lo necesiten. Al reducir el tiempo dedicado a buscar contenido y aumentar la participación, crea una experiencia de aprendizaje más inteligente y eficiente.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Una plataforma integral de gestión de recursos humanos y personal que combina las operaciones tradicionales de RR. HH. con potentes capacidades de CRM. Desde la incorporación de empleados, el seguimiento de asistencia, la gestión de nóminas y las revisiones de desempeño hasta los canales de candidatos, los flujos de trabajo de reclutamiento y la gestión de relaciones con los clientes, la plataforma centraliza todos los aspectos de los recursos humanos en un solo ecosistema."
+				"description": "Una plataforma integral de gestión de recursos humanos y personal que combina las operaciones tradicionales de RR. HH. con potentes capacidades de CRM. Desde la incorporación de empleados, el seguimiento de asistencia, la gestión de nóminas y las revisiones de desempeño hasta los canales de candidatos, los flujos de trabajo de reclutamiento y la gestión de relaciones con los clientes, la plataforma centraliza todos los aspectos de los recursos humanos en un solo ecosistema.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Una plataforma social colaborativa construida en torno a experiencias compartidas. Los usuarios pueden crear grupos privados o públicos donde amigos, familias o equipos pueden chatear, compartir archivos multimedia y preservar sus recuerdos más significativos en un solo lugar. Moments transforma las conversaciones en una línea de tiempo viva de experiencias compartidas."
+				"description": "Una plataforma social colaborativa construida en torno a experiencias compartidas. Los usuarios pueden crear grupos privados o públicos donde amigos, familias o equipos pueden chatear, compartir archivos multimedia y preservar sus recuerdos más significativos en un solo lugar. Moments transforma las conversaciones en una línea de tiempo viva de experiencias compartidas.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Una plataforma de chat de IA que brinda a los usuarios un control total sobre su experiencia de inteligencia artificial. En lugar de pagar tarifas de suscripción recurrentes, los usuarios simplemente pueden conectar sus propias claves API y acceder instantáneamente a sus modelos de IA favoritos a través de una interfaz limpia e intuitiva, manteniendo la propiedad de su uso y costos."
+				"description": "Una plataforma de chat de IA que brinda a los usuarios un control total sobre su experiencia de inteligencia artificial. En lugar de pagar tarifas de suscripción recurrentes, los usuarios simplemente pueden conectar sus propias claves API y acceder instantáneamente a sus modelos de IA favoritos a través de una interfaz limpia e intuitiva, manteniendo la propiedad de su uso y costos.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -109,7 +113,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Ponte en contacto",
@@ -144,8 +150,6 @@
 			"message": "Mensaje",
 			"messagePlaceholder": "Cuéntame sobre tu proyecto...",
 			"submit": "Enviar Mensaje",
-			"consent": "Acepto ser contactado sobre mi consulta.",
-			"consentRequired": "Marque la casilla para continuar.",
 			"submitting": "Enviando...",
 			"success": "¡Mensaje enviado! Te responderé en 24 horas.",
 			"error": "Algo salió mal. Inténtalo de nuevo.",

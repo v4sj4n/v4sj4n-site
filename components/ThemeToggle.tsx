@@ -32,7 +32,7 @@ export function ThemeToggle() {
 			type="button"
 			onClick={handleClick}
 			whileTap={{ scale: 0.96 }}
-			className="nav-button flex size-10 items-center justify-center text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1a73e8]"
+			className="nav-button flex size-10 items-center justify-center text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--c-accent)]"
 			aria-label={isLight ? t("themeDark") : t("themeLight")}
 		>
 			<span className="relative block size-[20px]">

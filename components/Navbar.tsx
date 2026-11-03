@@ -115,7 +115,7 @@ export function Navbar() {
 						href="/"
 						aria-label="Home"
 						onClick={handleLogoClick}
-						className="group shrink-0 rounded-full px-3 py-1.5 transition-all duration-150 hover:bg-[rgba(32,33,36,0.08)] dark:hover:bg-white/10"
+						className="group shrink-0 rounded-full px-3 py-1.5 transition-all duration-150 hover:bg-[rgba(22,56,44,0.08)] dark:hover:bg-white/10"
 					>
 						<span
 							className="whitespace-nowrap text-[15px] text-foreground"

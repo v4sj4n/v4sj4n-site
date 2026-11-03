@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Sistem Manajemen Pembelajaran (LMS) generasi berikutnya yang dirancang untuk mengubah cara siswa belajar dan guru mengajar. OptimoLMS memanfaatkan AI untuk merangkum dokumen panjang secara otomatis, mengekstrak konsep inti dari presentasi, menghasilkan materi pembelajaran yang dipersonalisasi, dan memberikan bantuan instan kapan pun siswa membutuhkan bantuan. Dengan mengurangi waktu yang dihabiskan untuk mencari konten, platform ini menciptakan pengalaman belajar yang lebih cerdas dan efisien."
+				"description": "Sistem Manajemen Pembelajaran (LMS) generasi berikutnya yang dirancang untuk mengubah cara siswa belajar dan guru mengajar. OptimoLMS memanfaatkan AI untuk merangkum dokumen panjang secara otomatis, mengekstrak konsep inti dari presentasi, menghasilkan materi pembelajaran yang dipersonalisasi, dan memberikan bantuan instan kapan pun siswa membutuhkan bantuan. Dengan mengurangi waktu yang dihabiskan untuk mencari konten, platform ini menciptakan pengalaman belajar yang lebih cerdas dan efisien.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Platform manajemen SDM dan tenaga kerja komprehensif yang menggabungkan operasional HR tradisional dengan kemampuan CRM yang kuat. Dari proses onboarding karyawan, pelacakan kehadiran, manajemen penggajian, dan tinjauan kinerja hingga manajemen rekrutmen, alur kerja perekrutan, dan manajemen hubungan klien, platform ini memusatkan setiap aspek sumber daya manusia ke dalam satu ekosistem terpadu."
+				"description": "Platform manajemen SDM dan tenaga kerja komprehensif yang menggabungkan operasional HR tradisional dengan kemampuan CRM yang kuat. Dari proses onboarding karyawan, pelacakan kehadiran, manajemen penggajian, dan tinjauan kinerja hingga manajemen rekrutmen, alur kerja perekrutan, dan manajemen hubungan klien, platform ini memusatkan setiap aspek sumber daya manusia ke dalam satu ekosistem terpadu.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Platform sosial kolaboratif yang dibangun di seputar pengalaman bersama. Pengguna dapat membuat grup privat atau publik di mana teman, keluarga, tim, atau komunitas dapat mengobrol, berbagi media, dan melestarikan kenangan paling berharga mereka di satu tempat. Moments mengubah percakapan menjadi linimasa hidup dari pengalaman bersama yang dapat dikunjungi kembali dan dirayakan bersama."
+				"description": "Platform sosial kolaboratif yang dibangun di seputar pengalaman bersama. Pengguna dapat membuat grup privat atau publik di mana teman, keluarga, tim, atau komunitas dapat mengobrol, berbagi media, dan melestarikan kenangan paling berharga mereka di satu tempat. Moments mengubah percakapan menjadi linimasa hidup dari pengalaman bersama yang dapat dikunjungi kembali dan dirayakan bersama.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Platform obrolan AI yang memberikan kontrol penuh kepada pengguna atas pengalaman AI mereka. Alih-alih membayar biaya langganan bulanan, pengguna cukup menghubungkan kunci API mereka sendiri dan langsung mengakses model AI favorit mereka melalui antarmuka yang bersih dan intuitif, sekaligus mempertahankan kepemilikan penuh atas penggunaan dan biaya mereka."
+				"description": "Platform obrolan AI yang memberikan kontrol penuh kepada pengguna atas pengalaman AI mereka. Alih-alih membayar biaya langganan bulanan, pengguna cukup menghubungkan kunci API mereka sendiri dan langsung mengakses model AI favorit mereka melalui antarmuka yang bersih dan intuitif, sekaligus mempertahankan kepemilikan penuh atas penggunaan dan biaya mereka.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Hubungi saya",
@@ -140,8 +146,6 @@
 			"message": "Pesan",
 			"messagePlaceholder": "Ceritakan tentang proyek Anda...",
 			"submit": "Kirim Pesan",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

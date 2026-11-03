@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Næsta kynslóð námsstjórnunarkerfa (LMS) hannað til að umbreyta því hvernig nemendur læra og kennarar kenna. OptimoLMS nýtir gervigreind til að draga sjálfkrafa saman löng skjöl, vinna lykilhugtök úr kynningum, búa til persónulegt námsefni og veita tafarlausa aðstoð hvenær sem nemendur þurfa hjálp. Með því að minnka tímann sem fer í að leita að efni skapar það snjallari og skilvirkari námsupplifun."
+				"description": "Næsta kynslóð námsstjórnunarkerfa (LMS) hannað til að umbreyta því hvernig nemendur læra og kennarar kenna. OptimoLMS nýtir gervigreind til að draga sjálfkrafa saman löng skjöl, vinna lykilhugtök úr kynningum, búa til persónulegt námsefni og veita tafarlausa aðstoð hvenær sem nemendur þurfa hjálp. Með því að minnka tímann sem fer í að leita að efni skapar það snjallari og skilvirkari námsupplifun.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Alhliða mannauðs- og starfsmannastjórnunarkerfi sem sameinar hefðbundinn mannauðsrekstur og öfluga CRM eiginleika. Allt frá móttöku nýrra starfsmanna, mætingarskráningu, launavinnslu og frammistöðumötum yfir í ráðningarferli og stjórnun viðskiptatengsla, samnýtir kerfið alla þætti mannauðsmála á einum stað."
+				"description": "Alhliða mannauðs- og starfsmannastjórnunarkerfi sem sameinar hefðbundinn mannauðsrekstur og öfluga CRM eiginleika. Allt frá móttöku nýrra starfsmanna, mætingarskráningu, launavinnslu og frammistöðumötum yfir í ráðningarferli og stjórnun viðskiptatengsla, samnýtir kerfið alla þætti mannauðsmála á einum stað.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Samstarfsvettvangur hannaður í kringum sameiginlega upplifun. Notendur geta búið til lokaða eða opna hópa þar sem vinir, fjölskyldur eða teymi geta spjallað, deilt miðlum og varðveitt sínar mikilvægustu minningar á einum stað. Moments breytir samræðum í lifandi tímalínu sameiginlegrar upplifunar."
+				"description": "Samstarfsvettvangur hannaður í kringum sameiginlega upplifun. Notendur geta búið til lokaða eða opna hópa þar sem vinir, fjölskyldur eða teymi geta spjallað, deilt miðlum og varðveitt sínar mikilvægustu minningar á einum stað. Moments breytir samræðum í lifandi tímalínu sameiginlegrar upplifunar.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Gervigreindarspjallkerfi sem gefur notendum fulla stjórn á upplifun sinni. Í stað þess að borga endurtekin áskriftargjöld geta notendur einfaldlega tengt eigin API lykla og fengið tafarlausan aðgang að sínum uppáhalds gervigreindarlíkönum í gegnum einfalt og skýrt viðmót, á meðan þeir halda eignarhaldinu á notkun sinni og kostnaði."
+				"description": "Gervigreindarspjallkerfi sem gefur notendum fulla stjórn á upplifun sinni. Í stað þess að borga endurtekin áskriftargjöld geta notendur einfaldlega tengt eigin API lykla og fengið tafarlausan aðgang að sínum uppáhalds gervigreindarlíkönum í gegnum einfalt og skýrt viðmót, á meðan þeir halda eignarhaldinu á notkun sinni og kostnaði.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -113,7 +117,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Hafa samband",
@@ -148,8 +154,6 @@
 			"message": "Skilaboð",
 			"messagePlaceholder": "Segðu mér frá verkefninu þínu...",
 			"submit": "Senda skilaboð",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

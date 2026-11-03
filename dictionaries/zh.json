@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "下一代学习管理系统 (LMS)，旨在彻底改变学生的学习方式和教师的教学方式。OptimoLMS 利用人工智能自动总结冗长的文档、从演示文稿中提取核心概念、生成个性化的学习材料，并在学生需要帮助时随时提供即时援助。通过减少寻找内容的时间并提高参与度，它为教师和学习者创造了更智能、更高效的学习体验。"
+				"description": "下一代学习管理系统 (LMS)，旨在彻底改变学生的学习方式和教师的教学方式。OptimoLMS 利用人工智能自动总结冗长的文档、从演示文稿中提取核心概念、生成个性化的学习材料，并在学生需要帮助时随时提供即时援助。通过减少寻找内容的时间并提高参与度，它为教师和学习者创造了更智能、更高效的学习体验。",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "一个综合性的人力资源和劳动力管理平台，将传统的人事运营与强大的 CRM 功能相结合。从员工入职、考勤跟踪、薪酬管理、绩效评估到候选人管道、招聘工作流程和客户关系管理，该平台将人力资源的各个方面集中到一个单一的生态系统中。"
+				"description": "一个综合性的人力资源和劳动力管理平台，将传统的人事运营与强大的 CRM 功能相结合。从员工入职、考勤跟踪、薪酬管理、绩效评估到候选人管道、招聘工作流程和客户关系管理，该平台将人力资源的各个方面集中到一个单一的生态系统中。",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "一个围绕共同体验构建的协作式社交平台。用户可以创建私有或公开群组，供朋友、家人、团队或社区进行聊天、分享媒体并把他们最有意义的回忆珍藏在一个地方。Moments 将对话转化为共同体验的生动时间线。"
+				"description": "一个围绕共同体验构建的协作式社交平台。用户可以创建私有或公开群组，供朋友、家人、团队或社区进行聊天、分享媒体并把他们最有意义的回忆珍藏在一个地方。Moments 将对话转化为共同体验的生动时间线。",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "一个让用户完全掌控其 AI 体验的 AI 聊天平台。用户无需支付周期性的订阅费用，只需连接自己的 API 密钥，即可通过干净直观的界面立即访问自己喜爱的 AI 模型，同时保持对使用额度和成本的所有权。"
+				"description": "一个让用户完全掌控其 AI 体验的 AI 聊天平台。用户无需支付周期性的订阅费用，只需连接自己的 API 密钥，即可通过干净直观的界面立即访问自己喜爱的 AI 模型，同时保持对使用额度和成本的所有权。",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "保持联系",
@@ -140,8 +146,6 @@
 			"message": "留言内容",
 			"messagePlaceholder": "向我介绍一下您的项目...",
 			"submit": "发送消息",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

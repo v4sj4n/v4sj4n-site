@@ -1,7 +1,7 @@
 {
 	"metadata": {
 		"title": "Vasjan Çupri, Full-stack Developer",
-		"description": "Full-stack developer focused on building exceptional digital products. Leveraging modern web technologies and AI, I create scalable, performant, and user-centric solutions that solve real business problems."
+		"description": "I help small teams turn tangled ideas into warm, working software — from AI study help students actually use to HR and chat tools that stay fast and simple."
 	},
 	"nav": {
 		"home": "Home",
@@ -14,7 +14,7 @@
 		"badge": "Available for work",
 		"title": "I build friendly",
 		"titleAccent": "software that works.",
-		"description": "Full-stack developer focused on building exceptional digital products. Leveraging modern web technologies and AI, I create scalable, performant, and user-centric solutions that solve real business problems.",
+		"description": "I help small teams turn tangled ideas into warm, working software — from AI study help students actually use to HR and chat tools that stay fast and simple.",
 		"resume": "View Resume",
 		"work": "See my work",
 		"scroll": "Scroll",
@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Turns long course docs and decks into short AI summaries, key concepts, and study help, so students stop hunting and start learning."
+				"description": "Turns long course docs and decks into short AI summaries, key concepts, and study help, so students stop hunting and start learning.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "One place for onboarding, attendance, payroll, and hiring pipelines, with real-time analytics for day-to-day HR work."
+				"description": "One place for onboarding, attendance, payroll, and hiring pipelines, with real-time analytics for day-to-day HR work.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Private groups for friends, family, and teams to chat, share media, and keep memories in a living timeline."
+				"description": "Private groups for friends, family, and teams to chat, share media, and keep memories in a living timeline.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Bring your own API keys and chat with top AI models in one clean inbox, no subscription, you own usage and cost."
+				"description": "Bring your own API keys and chat with top AI models in one clean inbox, no subscription, you own usage and cost.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -105,7 +109,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Get in touch",
@@ -140,8 +146,6 @@
 			"message": "Message",
 			"messagePlaceholder": "Tell me about your project...",
 			"submit": "Send Message",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",

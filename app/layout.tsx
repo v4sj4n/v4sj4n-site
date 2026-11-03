@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Alexandria, Space_Mono } from "next/font/google";
+import { Alexandria, Marcellus, Space_Mono } from "next/font/google";
 import { AuraBackground } from "@/components/AuraBackground";
 import "./globals.css";
 
@@ -13,17 +13,24 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
 	themeColor: [
-		{ media: "(prefers-color-scheme: light)", color: "#ffffff" },
-		{ media: "(prefers-color-scheme: dark)", color: "#202124" },
+		{ media: "(prefers-color-scheme: light)", color: "#f2efe5" },
+		{ media: "(prefers-color-scheme: dark)", color: "#141d1b" },
 	],
 };
 
-// OFL-licensed type: Alexandria (headings/body) + Space Mono (code).
+// OFL-licensed type: Marcellus (headings), Alexandria (body) + Space Mono (code).
 // next/font self-hosts the files at build time — no runtime Google requests.
 const alexandria = Alexandria({
 	subsets: ["arabic", "latin", "latin-ext", "vietnamese"],
 	display: "swap",
 	variable: "--font-alexandria",
+});
+
+const marcellus = Marcellus({
+	subsets: ["latin", "latin-ext"],
+	weight: "400",
+	display: "swap",
+	variable: "--font-marcellus",
 });
 
 const spaceMono = Space_Mono({
@@ -55,7 +62,7 @@ export default function RootLayout({
 	return (
 		<html
 			lang="en"
-			className={`h-full antialiased ${alexandria.variable} ${spaceMono.variable}`}
+			className={`h-full antialiased ${alexandria.variable} ${marcellus.variable} ${spaceMono.variable}`}
 			suppressHydrationWarning
 		>
 			<head>

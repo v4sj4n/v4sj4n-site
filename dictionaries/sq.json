@@ -61,19 +61,23 @@
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
-				"description": "Një Sistem i Menaxhimit të Të Nxënit (LMS) i gjeneratës së ardhshme i krijuar për të transformuar mënyrën se si studentët nxënë dhe edukatorët mësojnë. OptimoLMS përdor AI për të përmbledhur automatikisht dokumente të gjata, për të nxjerrë koncepte kyçe nga prezantimet, për të gjeneruar materiale mësimore të personalizuara dhe për të ofruar ndihmë të menjëhershme sa herë që studentët kanë nevojë. Duke reduktuar kohën e shpenzuar për të kërkuar nëpër përmbajtje dhe duke rritur angazhimin, ai krijon një përvojë më të zgjuar dhe më efikase të të nxënit si për mësuesit ashtu edhe për nxënësit."
+				"description": "Një Sistem i Menaxhimit të Të Nxënit (LMS) i gjeneratës së ardhshme i krijuar për të transformuar mënyrën se si studentët nxënë dhe edukatorët mësojnë. OptimoLMS përdor AI për të përmbledhur automatikisht dokumente të gjata, për të nxjerrë koncepte kyçe nga prezantimet, për të gjeneruar materiale mësimore të personalizuara dhe për të ofruar ndihmë të menjëhershme sa herë që studentët kanë nevojë. Duke reduktuar kohën e shpenzuar për të kërkuar nëpër përmbajtje dhe duke rritur angazhimin, ai krijon një përvojë më të zgjuar dhe më efikase të të nxënit si për mësuesit ashtu edhe për nxënësit.",
+				"outcome": "AI summaries for long course docs — live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
-				"description": "Një platformë gjithëpërfshirëse e BNJ-së (Burimeve Njerëzore) dhe menaxhimit të fuqisë punëtore që ndërthur operacionet tradicionale të BNJ-së me aftësi të fuqishme të CRM-së. Nga pranimi i punonjësve të rinj, ndjekja e pjesëmarrjes, menaxhimi i pagave dhe rishikimet e performancës, deri te tubacionet e kandidatëve, rrjedhat e punës së rekrutimit dhe menaxhimi i marrëdhënieve me klientët, platforma qendërzon çdo aspekt të burimeve njerëzore në një ekosistem të vetëm. E projektuar për të rregulluar operacionet, për të përmirësuar produktivitetin e ekipit dhe për të ofruar njohuri të zbatueshme përmes analizave në kohë reale dhe automatizimit."
+				"description": "Një platformë gjithëpërfshirëse e BNJ-së (Burimeve Njerëzore) dhe menaxhimit të fuqisë punëtore që ndërthur operacionet tradicionale të BNJ-së me aftësi të fuqishme të CRM-së. Nga pranimi i punonjësve të rinj, ndjekja e pjesëmarrjes, menaxhimi i pagave dhe rishikimet e performancës, deri te tubacionet e kandidatëve, rrjedhat e punës së rekrutimit dhe menaxhimi i marrëdhënieve me klientët, platforma qendërzon çdo aspekt të burimeve njerëzore në një ekosistem të vetëm. E projektuar për të rregulluar operacionet, për të përmirësuar produktivitetin e ekipit dhe për të ofruar njohuri të zbatueshme përmes analizave në kohë reale dhe automatizimit.",
+				"outcome": "Onboarding to payroll in one place"
 			},
 			"moments": {
 				"title": "Moments",
-				"description": "Një platformë sociale bashkëpunuese e ndërtuar rreth përvojave të ndara. Përdoruesit mund të krijojnë grupe private ose publike ku miqtë, familjet, ekipet ose komunitetet mund të bisedojnë, të ndajnë media dhe të ruajnë kujtimet e tyre më domethënëse në një vend. Pavarësisht nëse bëhet fjalë për dokumentimin e udhëtimeve, ngjarjeve, pikave historike apo jetës së përditshme, Moments i shndërron bisedat në një linjë kohore të gjallë të përvojave të ndara që mund të rishikohen dhe të festohen së bashku."
+				"description": "Një platformë sociale bashkëpunuese e ndërtuar rreth përvojave të ndara. Përdoruesit mund të krijojnë grupe private ose publike ku miqtë, familjet, ekipet ose komunitetet mund të bisedojnë, të ndajnë media dhe të ruajnë kujtimet e tyre më domethënëse në një vend. Pavarësisht nëse bëhet fjalë për dokumentimin e udhëtimeve, ngjarjeve, pikave historike apo jetës së përditshme, Moments i shndërron bisedat në një linjë kohore të gjallë të përvojave të ndara që mund të rishikohen dhe të festohen së bashku.",
+				"outcome": "Private groups with a living timeline"
 			},
 			"vaschat": {
 				"title": "VasChat",
-				"description": "Një platformë bisede me AI që u jep përdoruesve kontroll të plotë mbi përvojën e tyre të inteligjencës artificiale. Në vend që të paguajnë tarifa të përsëritura abonimi, përdoruesit thjesht mund të lidhin çelësat e tyre të API-së dhe të qasen menjëherë në modelet e tyre të preferuara të AI përmes një ndërfaqeje të pastër dhe intuitive. VasChat mbështet ofrues dhe modele të shumta, duke i lejuar përdoruesit të krahasojnë përgjigjet, të menaxhojnë bisedat dhe të përdorin aftësitë e avancuara të AI duke ruajtur pronësinë e përdorimit dhe kostove të tyre."
+				"description": "Një platformë bisede me AI që u jep përdoruesve kontroll të plotë mbi përvojën e tyre të inteligjencës artificiale. Në vend që të paguajnë tarifa të përsëritura abonimi, përdoruesit thjesht mund të lidhin çelësat e tyre të API-së dhe të qasen menjëherë në modelet e tyre të preferuara të AI përmes një ndërfaqeje të pastër dhe intuitive. VasChat mbështet ofrues dhe modele të shumta, duke i lejuar përdoruesit të krahasojnë përgjigjet, të menaxhojnë bisedat dhe të përdorin aftësitë e avancuara të AI duke ruajtur pronësinë e përdorimit dhe kostove të tyre.",
+				"outcome": "Your keys, your models, no subscription"
 			}
 		},
 		"mockups": {
@@ -109,7 +113,9 @@
 				"claudeModel": "Claude 4.6 Sonnet",
 				"gptModel": "GPT 5.5"
 			}
-		}
+		},
+		"askAbout": "Ask about this build",
+		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Kontaktoni",
@@ -144,8 +150,6 @@
 			"message": "Mesazhi",
 			"messagePlaceholder": "Më tregoni për projektin tuaj...",
 			"submit": "Dërgo Mesazhin",
-			"consent": "I agree to be contacted about my inquiry.",
-			"consentRequired": "Please accept the checkbox to continue.",
 			"submitting": "Sending...",
 			"success": "Message sent! I'll get back to you within 24 hours.",
 			"error": "Something went wrong. Please try again.",
