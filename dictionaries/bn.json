@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "একটি নেক্সট-জেনারেশন লার্নিং ম্যানেজমেন্ট সিস্টেম যা শিক্ষার্থীদের শেখার এবং শিক্ষকদের শেখানোর পদ্ধতিকে বদলে দেওয়ার জন্য ডিজাইন করা হয়েছে। OptimoLMS দীর্ঘ ডকুমেন্ট স্বয়ংক্রিয়ভাবে সংক্ষিপ্ত করতে, প্রেজেন্টেশন থেকে মূল ধারণাগুলো বের করতে, ব্যক্তিগতকৃত শেখার উপাদান তৈরি করতে এবং শিক্ষার্থীদের যখনই প্রয়োজন তাৎক্ষণিক সহায়তা প্রদান করতে এআই ব্যবহার করে। কনটেন্ট খোঁজার সময় কমিয়ে এবং এনগেজমেন্ট বাড়িয়ে, এটি শিক্ষক এবং শিক্ষার্থী উভয়ের জন্যই একটি স্মার্ট ও দক্ষ শেখার পরিবেশ তৈরি করে।",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "যোগাযোগ করুন",

@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "下一代学习管理系统 (LMS)，旨在彻底改变学生的学习方式和教师的教学方式。OptimoLMS 利用人工智能自动总结冗长的文档、从演示文稿中提取核心概念、生成个性化的学习材料，并在学生需要帮助时随时提供即时援助。通过减少寻找内容的时间并提高参与度，它为教师和学习者创造了更智能、更高效的学习体验。",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "保持联系",

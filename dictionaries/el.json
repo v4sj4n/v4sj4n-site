@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Ένα σύστημα διαχείρισης μάθησης (LMS) επόμενης γενιάς, σχεδιασμένο να μεταμορφώσει τον τρόπο με τον οποίο οι μαθητές μαθαίνουν και οι εκπαιδευτικοί διδάσκουν. Το OptimoLMS αξιοποιεί την τεχνητή νοημοσύνη για να συνοψίζει αυτόματα μακροσκελή έγγραφα, να εξάγει βασικές έννοιες από παρουσιάσεις, να δημιουργεί εξατομικευμένο εκπαιδευτικό υλικό και να παρέχει άμεση βοήθεια όποτε οι μαθητές τη χρειάζονται. Μειώνοντας τον χρόνο αναζήτησης περιεχομένου, δημιουργεί μια πιο έξυπνη και αποτελεσματική μαθησιακή εμπειρία.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -119,7 +119,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Επικοινωνήστε",

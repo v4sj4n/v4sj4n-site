@@ -20,29 +20,51 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-	/* 60/30/10 TotK — 60 parchment (background + surface), 30 slate teal
-	   (text, borders, olive frames), 10 Zonai teal (signal) with gold trim. */
-	--c-main: #f2efe5;
-	--c-ink: #344c49;
-	--c-body: #344c49;
-	--c-muted: #4f5e58;
-	--c-faint: #5a6863;
-	--c-card: #e8e5d9;
-	--c-card-high: #dedbcd;
-	--c-line: #c8c6b8;
-	--c-line-strong: #6e7b45;
-	--c-on-secondary: #f2efe5;
-	--c-secondary: #344c49;
-	--c-accent: #67d8c0;
-	--c-accent-strong: #4fc4ab;
-	--c-accent-ink: #1a6356;
-	--c-accent-wash: #dcf3ec;
-	--c-accent-wash-2: #b4ebde;
-	--c-accent-glow: #67d8c0;
-	--c-accent-contrast: #1f3532;
-	--c-gold: #d5b66a;
-	/* Focus ring — dark teal in light mode (5.6:1); bright teal fails non-text 3:1 */
-	--c-focus: #1a6356;
+	/* Kinetic Studio — 95% cool neutrals, one steel-blue accent. */
+	--grey-0: #ffffff;
+	--grey-10: #f8f9fc;
+	--grey-20: #eff2f7;
+	--grey-50: #e6eaf0;
+	--grey-100: #e1e6ec;
+	--grey-200: #cdd4dc;
+	--grey-300: #b2bbc5;
+	--grey-400: #8d96a8;
+	--grey-600: #5e6472;
+	--grey-700: #45474d;
+	--grey-800: #33353b;
+	--grey-900: #2a2c32;
+	--grey-1000: #212226;
+	--grey-1100: #18191d;
+	--grey-1200: #121317;
+	--accent-base: #537fc4;
+	--ease-standard: cubic-bezier(0.2, 0, 0, 1);
+
+	--c-main: var(--grey-10);
+	--c-ink: var(--grey-1200);
+	--c-body: var(--grey-700);
+	--c-muted: var(--grey-600);
+	--c-faint: var(--grey-600);
+	--c-card: var(--grey-0);
+	--c-card-high: var(--grey-20);
+	--c-line: var(--grey-100);
+	--c-line-strong: var(--grey-200);
+	--c-on-secondary: var(--grey-0);
+	--c-secondary: var(--grey-1200);
+	--c-accent: #3d68ac;
+	--c-accent-strong: #345c9b;
+	--c-accent-ink: #3d68ac;
+	--c-accent-wash: color-mix(in srgb, var(--accent-base) 8%, transparent);
+	--c-accent-contrast: #ffffff;
+	--c-border-hover: var(--grey-300);
+	--c-focus: #3d68ac;
+	--c-field-border: #7f8798;
+	--c-hover: rgba(18, 19, 23, 0.05);
+	--c-active: rgba(18, 19, 23, 0.09);
+	--c-input: var(--grey-10);
+	--c-cta-bg: var(--grey-1200);
+	--c-cta-text: var(--grey-0);
+	--c-cta-hover: var(--grey-1000);
+	--c-popover-shadow: 0 8px 24px -12px rgb(18 19 23 / 0.25);
 
 	/* App tokens (keeps existing Tailwind classes working) */
 	--background: var(--c-main);
@@ -62,12 +84,7 @@
 	--accent-foreground: var(--c-accent-contrast);
 	--destructive: #c5221f;
 	--destructive-foreground: #fff;
-	--success: #188038;
-	--success-foreground: #fff;
 
-	--mockup-mix-base: white;
-	--mockup-mix-base-translucent: rgba(255, 255, 255, 0.9);
-	--mockup-mix-base-light: rgba(255, 255, 255, 0.55);
 
 	/* Shape / space / layout */
 	--breakpoint-max: 1728px;
@@ -167,48 +184,49 @@
 	--ease-out-back: cubic-bezier(0.34, 1.85, 0.64, 1);
 
 	/* Starter aliases */
-	--agy-ink: var(--c-ink);
-	--agy-muted: var(--c-muted);
-	--agy-paper: #fff;
-	--agy-container: var(--c-card);
-	--agy-container-high: var(--c-card-high);
-	--agy-line: var(--c-line);
 	--agy-radius-pill: 9999px;
 	--agy-radius-xl: 36px;
 	--agy-font:
-		var(--font-marcellus), var(--font-alexandria), system-ui, sans-serif;
-	--agy-body-font: var(--font-alexandria), system-ui, sans-serif;
-	--agy-code: var(--font-space-mono), ui-monospace, monospace;
+		var(--font-display-face), var(--font-alexandria), -apple-system,
+		BlinkMacSystemFont, sans-serif;
+	--agy-body-font:
+		var(--font-body-face), var(--font-alexandria), -apple-system, BlinkMacSystemFont,
+		"Segoe UI", sans-serif;
+	--agy-code: var(--font-mono-face), ui-monospace, SFMono-Regular, Menlo,
+		monospace;
 	/* Self-hosted subset (see @font-face "Site Symbols" above) — same
 	   Google Symbols design language, no runtime Google request. */
 	--agy-icons: "Site Symbols";
 }
 
 .dark {
-	/* 60/30/10 in the dark — MAXIMUM contrast:
-	   black petrol ground, near-white ink, aqua that glows.
-	   Hover states go LIGHTER (never darker), and the accent
-	   contrast token is for on-accent surfaces only. */
-	--c-main: #141d1b;
-	--c-ink: #f2efe5;
-	--c-body: #dedbcd;
-	--c-muted: #a9b5ae;
-	--c-faint: #81918a;
-	--c-card: #1c2725;
-	--c-card-high: #24322f;
-	--c-on-secondary: #141d1b;
-	--c-secondary: #2a3c39;
-	--c-line: #2f3f3b;
-	--c-line-strong: #8c9b63;
-	--c-accent: #67d8c0;
-	--c-accent-strong: #8ce3d0;
-	--c-accent-ink: #8ce3d0;
-	--c-accent-wash: #17332d;
-	--c-accent-wash-2: #1f4a41;
-	--c-accent-glow: #67d8c0;
-	--c-accent-contrast: #141d1b;
-	--c-gold: #d5b66a;
-	--c-focus: #8ce3d0;
+	color-scheme: dark;
+	--c-main: var(--grey-1200);
+	--c-ink: #e8eaee;
+	--c-body: #a1a7b3;
+	--c-muted: #a1a7b3;
+	--c-faint: #8a91a0;
+	--c-card: var(--grey-1100);
+	--c-card-high: var(--grey-1000);
+	--c-on-secondary: var(--grey-1200);
+	--c-secondary: var(--grey-0);
+	--c-line: rgba(255, 255, 255, 0.08);
+	--c-line-strong: rgba(255, 255, 255, 0.13);
+	--c-accent: #7ba4e6;
+	--c-accent-strong: #93b5ec;
+	--c-accent-ink: #7ba4e6;
+	--c-accent-wash: color-mix(in srgb, var(--accent-base) 14%, transparent);
+	--c-accent-contrast: #121317;
+	--c-border-hover: rgba(255, 255, 255, 0.22);
+	--c-focus: #7ba4e6;
+	--c-field-border: #6b7280;
+	--c-hover: rgba(255, 255, 255, 0.065);
+	--c-active: rgba(255, 255, 255, 0.11);
+	--c-input: rgba(255, 255, 255, 0.055);
+	--c-cta-bg: var(--grey-0);
+	--c-cta-text: var(--grey-1200);
+	--c-cta-hover: var(--grey-50);
+	--c-popover-shadow: 0 8px 24px -12px rgb(0 0 0 / 0.6);
 
 	--background: var(--c-main);
 	--foreground: var(--c-ink);
@@ -227,9 +245,6 @@
 	--destructive: #f28b82;
 	--destructive-foreground: var(--c-main);
 
-	--mockup-mix-base: #2a3850;
-	--mockup-mix-base-translucent: rgba(0, 0, 0, 0.9);
-	--mockup-mix-base-light: rgba(0, 0, 0, 0.55);
 }
 
 @theme inline {
@@ -250,12 +265,10 @@
 	--color-accent-foreground: var(--accent-foreground);
 	--color-destructive: var(--destructive);
 	--color-destructive-foreground: var(--destructive-foreground);
-	--color-success: var(--success);
-	--color-success-foreground: var(--success-foreground);
-	--font-sans: var(--font-alexandria), system-ui, sans-serif;
-	--font-serif:
-		var(--font-marcellus), var(--font-alexandria), system-ui, sans-serif;
-	--font-mono: var(--font-space-mono), ui-monospace, monospace;
+	--font-sans: var(--agy-body-font);
+	--font-serif: var(--agy-font);
+	--font-display: var(--agy-font);
+	--font-mono: var(--agy-code);
 }
 
 @media (max-width: 1600px) {
@@ -320,9 +333,6 @@ html {
    Stroke is ink at 4.7% (light) / parchment at 3% (dark), baked into the SVG. */
 body {
 	background-color: var(--background);
-	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='69.282'%3E%3Cpath d='M0 0H40M0 34.641H40M0 69.282H40M0 0L40 69.282M40 0L0 69.282' fill='none' stroke='rgba(52,76,73,0.047)' stroke-width='1'/%3E%3C/svg%3E");
-	background-size: 40px 69.282px;
-	background-attachment: fixed;
 	color: var(--foreground);
 	font-family: var(--agy-body-font, var(--agy-font)), system-ui, sans-serif;
 	font-optical-sizing: auto;
@@ -515,10 +525,13 @@ p {
 	background: rgba(32, 33, 36, 0.04);
 	border-radius: 999px;
 	padding: 8px 16px;
-	font-size: 14.5px;
+	font-size: 14px;
 	font-weight: 500;
-	font-family: var(--agy-font);
-	transition: all 0.15s ease-out;
+	font-family: var(--agy-body-font);
+	transition:
+		background-color 150ms ease,
+		color 150ms ease,
+		transform 160ms var(--ease-out-quint);
 	color: var(--c-body);
 }
 .nav-button:hover {
@@ -575,14 +588,9 @@ p {
 
 /* Media cards — 24-36px radius, no shadow, tonal + hairline */
 .feature-media {
-	border-radius: 6px;
+	border-radius: 16px;
 	overflow: hidden;
 	line-height: 0;
-}
-@media (min-width: 768px) {
-	.feature-media {
-		border-radius: 8px;
-	}
 }
 .feature-media img {
 	width: 100%;
@@ -728,7 +736,9 @@ code,
 	border-radius: 8px;
 	font-size: 16px;
 	line-height: 1.5;
-	transition: all 0.15s ease-out;
+	transition:
+		border-color 150ms ease,
+		box-shadow 150ms ease;
 }
 .contact-input::placeholder {
 	color: var(--c-muted);
@@ -760,10 +770,10 @@ code,
 	line-height: 1.4;
 }
 .g-error {
-	color: #d93025;
+	color: var(--destructive);
 }
 .dark .g-error {
-	color: #f28b82;
+	color: var(--destructive);
 }
 
 /* Screen reader only utility */
@@ -883,55 +893,50 @@ html.theme-switching * {
 	background: color-mix(in oklch, var(--foreground) 40%, transparent);
 }
 
-/* ───────────── Hyrule layer ─────────────
-   Zelda styling on top of the tokens: Marcellus inscriptions, blue-framed
-   panels with corner rivets, faceted (rupee-cut) buttons. Triangle
-   motifs are hinted (diamonds, facets), never the literal Triforce. */
+/* ───────────── Kinetic Studio layer ─────────────
+   Flat surfaces, 1px hairlines, luminance stepping. One steel-blue accent
+   for focus, active and links; monochrome pill for the primary CTA.
+   Motion: 150–300ms on cubic-bezier(0.2, 0, 0, 1). */
 .agy-btn,
 .button {
-	clip-path: polygon(
-		12px 0,
-		calc(100% - 12px) 0,
-		100% 50%,
-		calc(100% - 12px) 100%,
-		12px 100%,
-		0 50%
-	);
-	padding-inline: 32px;
-	letter-spacing: 0.06em;
-	text-transform: uppercase;
-	font-size: 14px;
-	font-weight: 700;
+	border-radius: 9999px;
+	padding: 10px 22px;
+	font-family: var(--agy-body-font);
+	font-size: 14.5px;
+	font-weight: 500;
+	letter-spacing: -0.005em;
+	text-transform: none;
+	transition:
+		background-color 150ms var(--ease-standard),
+		border-color 150ms var(--ease-standard),
+		color 150ms var(--ease-standard);
 }
-/* Faceted buttons clip any outer outline, so focus is drawn inside:
-   focus-teal edge plus a parchment band, visible on teal and ink fills. */
 .agy-btn:focus-visible,
 .button:focus-visible {
 	outline: none;
-	box-shadow:
-		inset 0 0 0 2px var(--c-focus),
-		inset 0 0 0 4px var(--c-main);
+	box-shadow: 0 0 0 3px var(--c-focus);
 }
-/* Solid fill so hover can fade (gradients can't transition); transform
-   is left to motion's whileHover so CSS never fights it. */
 .agy-btn-primary {
-	background-color: var(--c-accent);
-	box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.25);
+	background-color: var(--c-cta-bg);
+	color: var(--c-cta-text);
+	box-shadow: none;
 }
 .agy-btn-primary:hover {
-	background-color: var(--c-accent-strong);
+	background-color: var(--c-cta-hover);
 }
-.agy-btn-secondary {
-	background: var(--c-ink);
-	color: var(--c-main);
-	border: 0;
+.agy-btn-primary:active {
+	background-color: var(--c-cta-hover);
 }
-.agy-btn-secondary:hover {
-	background: var(--c-body);
-	color: var(--c-accent-glow);
-}
+.agy-btn-secondary,
 .dark .agy-btn-secondary {
-	background: var(--c-card-high);
+	background: transparent;
+	color: var(--c-ink);
+	border: 1px solid var(--c-line-strong);
+}
+.agy-btn-secondary:hover,
+.dark .agy-btn-secondary:hover {
+	background: var(--c-hover);
+	border-color: var(--c-border-hover);
 	color: var(--c-ink);
 }
 
@@ -940,180 +945,156 @@ h2,
 h3,
 .agy-head {
 	font-family: var(--agy-font);
-	font-weight: 600;
-	letter-spacing: 0.01em;
+	font-weight: 500;
+	letter-spacing: -0.025em;
+}
+h1 {
+	letter-spacing: -0.035em;
+	line-height: 1.04;
 }
 .g-eyebrow {
 	display: inline-flex;
 	align-items: center;
-	gap: 10px;
-	color: var(--c-accent-ink);
-	letter-spacing: 0.22em;
-}
-.g-eyebrow::before,
-.g-eyebrow::after {
-	content: "";
-	width: 7px;
-	height: 7px;
-	background: var(--c-gold);
-	transform: rotate(45deg);
+	gap: 8px;
+	font-family: var(--agy-code);
+	font-size: 12px;
+	font-weight: 400;
+	letter-spacing: 0.06em;
+	color: var(--c-muted);
 }
 
-.contact-panel {
+.contact-panel,
+.dark .contact-panel {
 	position: relative;
-	border: 1px solid var(--c-accent);
-	border-radius: 4px;
-	box-shadow:
-		inset 0 0 0 4px var(--c-card),
-		inset 0 0 0 5px color-mix(in srgb, var(--c-line-strong) 60%, transparent);
-	/* Gold corner brackets — a carved-frame hint, not a costume */
-	--corner: linear-gradient(var(--c-gold), var(--c-gold));
-	background-image:
-		var(--corner), var(--corner), var(--corner), var(--corner), var(--corner),
-		var(--corner), var(--corner), var(--corner);
-	background-repeat: no-repeat;
-	background-size:
-		14px 2px,
-		2px 14px,
-		14px 2px,
-		2px 14px,
-		14px 2px,
-		2px 14px,
-		14px 2px,
-		2px 14px;
-	background-position:
-		top left,
-		top left,
-		top right,
-		top right,
-		bottom left,
-		bottom left,
-		bottom right,
-		bottom right;
+	background: var(--c-card);
+	border: 1px solid var(--c-line);
+	border-radius: 16px;
+	box-shadow: none;
 }
-/* Inputs share the faceted hex cut. clip-path would slice a border,
-   so .hex-field paints the border as its own hex and the input sits
-   1px inside it (2px + focus color while focused). */
-.hex-field {
-	--cut: 10px;
-	display: block;
-	padding: 1px;
-	background: var(--c-line-strong);
-	clip-path: polygon(
-		var(--cut) 0,
-		calc(100% - var(--cut)) 0,
-		100% 50%,
-		calc(100% - var(--cut)) 100%,
-		var(--cut) 100%,
-		0 50%
-	);
-	transition: background-color 0.15s ease-out;
+.code-chip {
+	height: 26px;
+	display: inline-flex;
+	align-items: center;
+	padding: 0 10px;
+	border-radius: 9999px;
+	clip-path: none;
+	background: var(--c-card-high);
+	border: 1px solid var(--c-line);
+	color: var(--c-body);
+	font-size: 12.5px;
+	letter-spacing: 0;
 }
-.hex-field:has(textarea) {
-	--cut: 14px;
-	clip-path: polygon(
-		var(--cut) 0,
-		calc(100% - var(--cut)) 0,
-		100% var(--cut),
-		100% calc(100% - var(--cut)),
-		calc(100% - var(--cut)) 100%,
-		var(--cut) 100%,
-		0 calc(100% - var(--cut)),
-		0 var(--cut)
-	);
+.contact-channel {
+	background: var(--c-card);
+	border: 1px solid var(--c-line);
+	border-radius: 10px;
+	clip-path: none;
+	padding-inline: 14px;
+	transition:
+		background-color 150ms var(--ease-standard),
+		border-color 150ms var(--ease-standard);
 }
+.contact-channel::before {
+	content: none;
+}
+.contact-channel:hover {
+	background: var(--c-hover);
+	border-color: var(--c-line-strong);
+}
+.contact-channel:focus-visible {
+	outline: none;
+	background: var(--c-card);
+	border-color: var(--c-focus);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--c-focus) 35%, transparent);
+}
+.hex-field,
+.hex-field:has(textarea),
 .hex-field:focus-within {
-	padding: 2px;
-	background: var(--c-focus);
+	display: block;
+	padding: 0;
+	background: none;
+	clip-path: none;
 }
+.contact-input,
+.dark .contact-input,
 .hex-field > .contact-input,
 .dark .hex-field > .contact-input {
 	display: block;
-	border: 0;
-	border-radius: 0;
-	box-shadow: none;
-	background: var(--c-main);
-	padding-inline: calc(var(--cut) + 8px);
-	clip-path: inherit;
+	background: var(--c-input);
+	border: 1px solid var(--c-field-border);
+	border-radius: 10px;
+	color: var(--c-ink);
+	font-size: 14px;
+	padding-inline: 12px;
+	clip-path: none;
+	transition:
+		border-color 150ms var(--ease-standard),
+		box-shadow 150ms var(--ease-standard);
 }
+.hex-field > textarea.contact-input {
+	border-radius: 16px;
+}
+.contact-input::placeholder,
+.dark .contact-input::placeholder {
+	color: var(--c-faint);
+}
+.contact-input:focus,
 .hex-field:focus-within > .contact-input {
-	box-shadow: none;
+	outline: none;
+	border-color: var(--c-accent);
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--c-focus) 35%, transparent);
 }
-.site-header {
-	border-bottom: 1px solid var(--c-accent);
-	box-shadow: 0 3px 0 -2px color-mix(in srgb, var(--c-gold) 45%, transparent);
+.site-header,
+.dark .site-header {
+	background: color-mix(in srgb, var(--c-main) 80%, transparent);
+	border-bottom: 1px solid var(--c-line);
+	box-shadow: none;
 }
 
 ::selection {
-	background: var(--c-gold);
-	color: var(--c-accent-contrast);
+	background: color-mix(in srgb, var(--accent-base) 25%, transparent);
+	color: var(--c-ink);
 }
 
-/* Links — high-visibility: deep-gold ink, thick gold underline that
-   fills on hover. Accent gold alone is too pale on parchment. */
+/* Links — steel-blue ink, hairline underline that strengthens on hover */
 .body a,
-.arrow-link {
-	color: var(--c-accent-ink);
-	font-weight: 600;
-	text-decoration: underline;
-	text-decoration-color: var(--c-accent);
-	text-decoration-thickness: 2px;
-	text-underline-offset: 4px;
-	transition:
-		background-size 0.2s ease-out,
-		color 0.15s;
-	background:
-		linear-gradient(var(--c-accent-wash-2), var(--c-accent-wash-2)) 0 100% /
-		100% 0 no-repeat;
-}
-.body a:hover,
-.arrow-link:hover {
-	color: var(--c-ink);
-	background-size: 100% 100%;
-}
-.nav-link {
-	position: relative;
-	font-weight: 600;
-	color: var(--c-ink);
-}
-.nav-link::after {
-	content: "";
-	position: absolute;
-	left: 14px;
-	right: 14px;
-	bottom: 2px;
-	height: 2px;
-	background: var(--c-accent-ink);
-	transform: scaleX(0);
-	transition: transform 0.2s ease-out;
-}
-.nav-link:hover::after,
-.nav-link[aria-current="true"]::after {
-	transform: scaleX(1);
-}
-.nav-link[aria-current="true"] {
-	color: var(--c-accent-ink);
-}
-
-/* Dark links — brighter blue, thicker rule, soft glow, solid fill on hover */
+.arrow-link,
 .dark .body a,
 .dark .arrow-link {
 	color: var(--c-accent-ink);
-	text-decoration-color: var(--c-accent);
-	text-decoration-thickness: 3px;
-	text-shadow: 0 0 12px color-mix(in srgb, var(--c-gold) 35%, transparent);
-	background-image: linear-gradient(var(--c-accent), var(--c-accent));
+	font-weight: 500;
+	text-decoration: underline;
+	text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 4px;
+	text-shadow: none;
+	background: none;
+	transition:
+		text-decoration-color 150ms var(--ease-standard),
+		color 150ms var(--ease-standard);
 }
+.body a:hover,
+.arrow-link:hover,
 .dark .body a:hover,
 .dark .arrow-link:hover {
-	color: var(--c-accent-contrast);
-	text-shadow: none;
-}
-.dark .nav-link {
-	color: var(--c-ink);
-}
-.dark .nav-link[aria-current="true"] {
 	color: var(--c-accent-ink);
+	text-decoration-color: currentColor;
+}
+.nav-link,
+.dark .nav-link {
+	position: relative;
+	font-weight: 500;
+	color: var(--c-body);
+}
+.nav-link:hover,
+.dark .nav-link:hover {
+	color: var(--c-ink);
+	background: var(--c-hover);
+}
+.nav-link[aria-current="true"],
+.dark .nav-link[aria-current="true"] {
+	color: var(--c-ink);
+	background: var(--c-active);
 }
 
 /* Hero ambience — faded dot grid, soft blue glow, hairline horizon */
@@ -1168,10 +1149,7 @@ h3,
 	position: relative;
 }
 .hero-card > div > div {
-	box-shadow: 0 18px 40px -18px rgb(52 76 73 / 0.35);
-}
-.dark body {
-	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='69.282'%3E%3Cpath d='M0 0H40M0 34.641H40M0 69.282H40M0 0L40 69.282M40 0L0 69.282' fill='none' stroke='rgba(242,239,229,0.03)' stroke-width='1'/%3E%3C/svg%3E");
+	box-shadow: 0 12px 32px -20px rgb(18 19 23 / 0.25);
 }
 .dark .hero-card > div > div {
 	box-shadow: 0 18px 40px -18px rgb(0 0 0 / 0.6);
@@ -1206,8 +1184,60 @@ button[type="submit"] {
 	border: 0;
 }
 .nav-button:hover {
-	background: color-mix(in srgb, var(--c-ink) 6%, transparent);
+	background: var(--c-hover);
 }
 .dark .nav-button:hover {
-	background: rgba(239, 236, 227, 0.08);
+	background: var(--c-hover);
+}
+
+/* Press feedback — every pressable confirms the tap. Subtle, fast, and
+   CSS-driven so it stays smooth while the main thread is busy. */
+.agy-btn,
+.button,
+.contact-channel {
+	transition-property: background-color, border-color, color, box-shadow,
+		transform;
+	transition-duration: 150ms, 150ms, 150ms, 150ms, 160ms;
+	transition-timing-function: ease, ease, ease, ease, var(--ease-out-quint);
+}
+.agy-btn:active,
+.button:active,
+.nav-button:active,
+.contact-channel:active {
+	transform: scale(0.96);
+}
+/* Touch taps fire :hover and leave it stuck — only tint on real pointers */
+@media (hover: none) {
+	.agy-btn-primary:hover {
+		background-color: var(--c-cta-bg);
+	}
+	.agy-btn-secondary:hover,
+	.dark .agy-btn-secondary:hover {
+		background: transparent;
+		border-color: var(--c-line-strong);
+	}
+	.nav-button:hover,
+	.dark .nav-button:hover,
+	.contact-channel:hover {
+		background: transparent;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.agy-btn:active,
+	.button:active,
+	.nav-button:active,
+	.contact-channel:active {
+		transform: none;
+	}
+}
+
+/* Project tabs overflow on narrow screens — fade the trailing edge so the
+   next tab visibly peeks past it instead of being silently clipped. */
+@media (max-width: 639px) {
+	.tab-scroll {
+		mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+	}
+	.tab-scroll:dir(rtl) {
+		mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
+	}
 }

@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Een next-generation Learning Management System (LMS) ontworpen om de manier waarop studenten leren en docenten lesgeven te transformeren. OptimoLMS maakt gebruik van AI om lange documenten automatisch samen te vatten, kernconcepten uit presentaties te extraheren, gepersonaliseerd leermateriaal te genereren en direct hulp te bieden wanneer studenten dat nodig hebben. Door zoektijden naar inhoud te verminderen en betrokkenheid te vergroten, creëert het een intelligentere, efficiëntere leerervaring.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -115,7 +115,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Neem contact op",

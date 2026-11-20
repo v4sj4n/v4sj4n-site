@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Un sistem de management al învățării (LMS) de generație următoare, conceput pentru a transforma modul în care studenții învață și profesorii predau. OptimoLMS folosește inteligența artificială pentru a rezuma automat documente lungi, a extrage concepte-cheie din prezentări, a genera materiale de învățare personalizate și a oferi asistență instantanee ori de câte ori studenții au nevoie de ajutor. Prin reducerea timpului petrecut cu căutarea conținutului și creșterea implicării, acesta creează o experiență de învățare mai inteligentă și mai eficientă atât pentru profesori, cât și pentru cursanți.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -115,7 +115,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Contactează-mă",

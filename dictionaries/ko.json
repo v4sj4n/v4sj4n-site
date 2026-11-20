@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "학생들의 학습 방식과 교육자들의 교수 방식을 혁신하기 위해 설계된 차세대 학습 관리 시스템(LMS)입니다. OptimoLMS는 AI를 활용하여 긴 문서를 자동으로 요약하고, 프레젠테이션에서 핵심 개념을 추출하며, 개인 맞춤형 학습 자료를 생성하고, 학생들이 도움이 필요할 때마다 즉각적인 지원을 제공합니다. 콘텐츠 검색에 소요되는 시간을 줄이고 참여도를 높여 교사와 학습자 모두에게 더 스마트하고 효율적인 학습 경험을 제공합니다.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "연락처",

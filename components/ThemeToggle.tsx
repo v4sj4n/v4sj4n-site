@@ -3,7 +3,6 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useTheme } from "@/hooks/useTheme";
-import { appleEase } from "@/lib/motion";
 
 const iconVariants = {
 	initial: { opacity: 0, scale: 0.25, filter: "blur(4px)" },
@@ -12,7 +11,7 @@ const iconVariants = {
 };
 
 // Synced crossfade — both icons animate together, Google micro-timing.
-const iconTransition = { duration: 0.15, ease: appleEase } as const;
+const iconTransition = { type: "spring", duration: 0.3, bounce: 0 } as const;
 
 export function ThemeToggle() {
 	const t = useTranslations("nav");

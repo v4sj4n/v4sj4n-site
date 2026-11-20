@@ -1,5 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Alexandria, Marcellus, Space_Mono } from "next/font/google";
+import {
+	Alexandria,
+	Bricolage_Grotesque,
+	IBM_Plex_Mono,
+	Instrument_Sans,
+} from "next/font/google";
 import { AuraBackground } from "@/components/AuraBackground";
 import "./globals.css";
 
@@ -13,31 +18,37 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
 	themeColor: [
-		{ media: "(prefers-color-scheme: light)", color: "#f2efe5" },
-		{ media: "(prefers-color-scheme: dark)", color: "#141d1b" },
+		{ media: "(prefers-color-scheme: light)", color: "#f8f9fc" },
+		{ media: "(prefers-color-scheme: dark)", color: "#121317" },
 	],
 };
 
-// OFL-licensed type: Marcellus (headings), Alexandria (body) + Space Mono (code).
-// next/font self-hosts the files at build time — no runtime Google requests.
+// Bricolage Grotesque (display) — characterful headings; Instrument Sans
+// (UI/body) — clean, slightly narrow; IBM Plex Mono for code.
+// Alexandria covers Arabic script.
+const bricolage = Bricolage_Grotesque({
+	subsets: ["latin", "latin-ext", "vietnamese"],
+	display: "swap",
+	variable: "--font-display-face",
+});
+
+const instrumentSans = Instrument_Sans({
+	subsets: ["latin", "latin-ext"],
+	display: "swap",
+	variable: "--font-body-face",
+});
+
+const plexMono = IBM_Plex_Mono({
+	weight: ["400", "500"],
+	subsets: ["latin", "latin-ext", "vietnamese"],
+	display: "swap",
+	variable: "--font-mono-face",
+});
+
 const alexandria = Alexandria({
-	subsets: ["arabic", "latin", "latin-ext", "vietnamese"],
+	subsets: ["arabic"],
 	display: "swap",
 	variable: "--font-alexandria",
-});
-
-const marcellus = Marcellus({
-	subsets: ["latin", "latin-ext"],
-	weight: "400",
-	display: "swap",
-	variable: "--font-marcellus",
-});
-
-const spaceMono = Space_Mono({
-	weight: ["400", "700"],
-	subsets: ["latin", "latin-ext"],
-	display: "swap",
-	variable: "--font-space-mono",
 });
 
 const themeInitScript = `
@@ -62,7 +73,7 @@ export default function RootLayout({
 	return (
 		<html
 			lang="en"
-			className={`h-full antialiased ${alexandria.variable} ${marcellus.variable} ${spaceMono.variable}`}
+			className={`h-full antialiased ${alexandria.variable} ${bricolage.variable} ${instrumentSans.variable} ${plexMono.variable}`}
 			suppressHydrationWarning
 		>
 			<head>

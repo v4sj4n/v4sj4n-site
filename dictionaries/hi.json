@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "एक अगली पीढ़ी का लर्निंग मैनेजमेंट सिस्टम जिसे छात्रों के सीखने और शिक्षकों के पढ़ाने के तरीके को बदलने के लिए डिज़ाइन किया गया है। OptimoLMS लंबे दस्तावेज़ों को स्वचालित रूप से सारांशित करने, प्रस्तुतियों से मुख्य अवधारणाओं को निकालने, व्यक्तिगत शिक्षण सामग्री उत्पन्न करने और छात्रों को जब भी आवश्यकता हो, तुरंत सहायता प्रदान करने के लिए एआई का उपयोग करता है। सामग्री खोजने में लगने वाले समय को कम करके और जुड़ाव बढ़ाकर, यह शिक्षकों और शिक्षार्थियों दोनों के लिए एक बेहतर, अधिक कुशल सीखने का अनुभव बनाता है।",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "संपर्क करें",

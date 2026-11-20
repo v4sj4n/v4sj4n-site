@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Sistem Manajemen Pembelajaran (LMS) generasi berikutnya yang dirancang untuk mengubah cara siswa belajar dan guru mengajar. OptimoLMS memanfaatkan AI untuk merangkum dokumen panjang secara otomatis, mengekstrak konsep inti dari presentasi, menghasilkan materi pembelajaran yang dipersonalisasi, dan memberikan bantuan instan kapan pun siswa membutuhkan bantuan. Dengan mengurangi waktu yang dihabiskan untuk mencari konten, platform ini menciptakan pengalaman belajar yang lebih cerdas dan efisien.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Hubungi saya",

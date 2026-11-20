@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Öğrencilerin öğrenme, eğitmenlerin ise öğretme biçimini dönüştürmek için tasarlanmış yeni nesil bir Öğrenme Yönetim Sistemi (LMS). OptimoLMS, uzun dokümanları otomatik olarak özetlemek, sunumlardan anahtar kavramları çıkarmak, kişiselleştirilmiş öğrenme materyalleri oluşturmak ve öğrencilerin yardıma ihtiyaç duyduğu her an anında destek sağlamak için yapay zekadan yararlanır. İçerik aramakla harcanan zamanı azaltıp etkileşimi artırarak hem öğretmenler hem de öğrenciler için daha akıllı ve verimli bir öğrenme deneyimi sunar.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "İletişime geçin",

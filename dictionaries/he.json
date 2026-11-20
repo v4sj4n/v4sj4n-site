@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "מערכת ניהול למידה (LMS) מהדור הבא, שנועדה לשנות את הדרך שבה סטודנטים לומדים ומרצים מלמדים. המערכת רותמת בינה מלאכותית כדי לסכם אוטומטית מסמכים ארוכים, לחלץ מושגי מפתח ממצגות, לייצר חומרי למידה מותאמים אישית ולספק תמיכה מיידית בכל פעם שהסטודנטים זקוקים לה. על ידי הפחתת זמן החיפוש והגברת המעורבות, היא מייצרת חוויית למידה חכמה ויעילה יותר.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -107,7 +107,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "צרו קשר",

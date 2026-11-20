@@ -121,8 +121,6 @@ export function HeroSection() {
 								href="/resume.pdf"
 								target="_blank"
 								rel="noopener noreferrer"
-								whileHover={prefersReducedMotion ? undefined : { scale: 1.02 }}
-								whileTap={prefersReducedMotion ? undefined : { scale: 0.96 }}
 								className="agy-btn agy-btn-primary text-[16px]"
 							>
 								{t("resume")}
@@ -153,7 +151,7 @@ export function HeroSection() {
 				style={{ opacity: scrollOpacity }}
 				className="absolute bottom-6 left-1/2 z-[5] flex -translate-x-1/2 flex-col items-center gap-2 [@media(max-height:600px)]:hidden"
 			>
-				<span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground/70 dark:text-[var(--c-muted)]">
+				<span className="font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
 					{t("scroll")}
 				</span>
 				<motion.div

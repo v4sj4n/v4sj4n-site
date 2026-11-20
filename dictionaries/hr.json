@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Sustav za upravljanje učenjem (LMS) sljedeće generacije, dizajniran da transformira način na koji studenti uče i profesori poučavaju. OptimoLMS koristi umjetnu inteligenciju za automatsko sažimanje dugih dokumenata, izdvajanje ključnih koncepata iz prezentacija, generiranje personaliziranih materijala za učenje i pružanje trenutne pomoći studentima kada im je potrebna. Smanjenjem vremena provedenog u potrazi za sadržajem i povećanjem angažmana, stvara pametnije i učinkovitije iskustvo učenja.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -119,7 +119,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Stupite u kontakt",

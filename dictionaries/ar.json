@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "نظام إدارة تعلم (LMS) من الجيل القادم، صُمم لإحداث ثورة في طريقة تعلم الطلاب وأسلوب تدريس المعلمين. يعتمد نظام OptimoLMS على الذاء الاصطناعي لتلخيص المستندات الطويلة تلقائيًا، واستخراج المفاهيم الأساسية من العروض التقديمية، وإنشاء مواد تعليمية مخصصة، وتقديم مساعدة فورية للطلاب وقتما احتاجوا إليها. من خلال تقليل الوقت المستغرق في البحث في المحتوى وزيادة التفاعل، فإنه يوفر تجربة تعليمية أكثر ذكاءً وكفاءة.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -119,7 +119,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "تواصل معي",

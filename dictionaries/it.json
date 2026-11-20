@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Un sistema di gestione dell'apprendimento (LMS) di nuova generazione, progettato per trasformare il modo in care gli studenti imparano e i docenti insegnano. OptimoLMS sfrutta l'IA per riassumere automaticamente documenti lunghi, estrarre concetti chiave dalle presentazioni, generare materiali didattici personalizzati e fornire assistenza istantanea ogni volta che gli studenti ne hanno bisogno. Riducendo il tempo speso a cercare contenuti e aumentando il coinvolgimento, crea un'esperienza di apprendimento più intelligente ed efficiente.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -115,7 +115,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Mettiti in contatto",

@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "טַכְסָא חַדְתָּא דְּדוּבָרָא דְּיוּלְפָנָא דְּעָבֵד שִׁחוּלָא לְאֹרְחָא דְּתַלְמִידֵי יָלְפִין וּמַלְּפָנֵי מַלְּפִין. הוּא מִתְרַחֵץ עַל בִינָתָא מְלָאכוּתָתָא לְמִקְטַע כְּתָבֵי אֲרִיכֵי, לְמִפְקַד עִקָּרֵי מִלִּין מִן חֶזְיוֹנֵי, וּלְמִבְנֵא מָאנֵי יוּלְפָנָא מְפָרְשֵׁי לְכָל גְּבַר. הוּא מַבְצִיר עִדָּנָא דְּבַעְיָתָא וּמַסְגֵּא חֶדְוָתָא.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "קִרְבָא לְקִשּׁוּרָא",

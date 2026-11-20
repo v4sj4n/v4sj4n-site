@@ -76,10 +76,10 @@ function ProjectTab({
 			aria-controls={`panel-${projectKey}`}
 			tabIndex={isActive ? 0 : -1}
 			onClick={onSelect}
-			className={`relative flex shrink-0 cursor-pointer items-center gap-2 border-b-2 px-3 py-3 text-[0.8125rem] transition-colors duration-150 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--c-focus)] sm:px-4 sm:py-3.5 ${
+			className={`relative flex h-8 shrink-0 cursor-pointer items-center gap-2 rounded-[8px] px-3 text-[0.8125rem] transition-colors duration-150 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--c-focus)] ${
 				isActive
-					? "border-[var(--c-accent)] font-semibold text-[var(--c-ink)]"
-					: "border-transparent text-[var(--c-muted)] hover:border-[var(--c-line)] hover:text-[var(--c-ink)]"
+					? "bg-[var(--c-active)] font-medium text-[var(--c-ink)]"
+					: "text-[var(--c-muted)] hover:bg-[var(--c-hover)] hover:text-[var(--c-ink)]"
 			}`}
 		>
 			<span
@@ -93,24 +93,10 @@ function ProjectTab({
 	);
 }
 
-function WindowControls() {
-	return (
-		<div
-			className="flex shrink-0 items-center gap-2 self-center pl-2 pr-3 sm:pr-4"
-			aria-hidden
-		>
-			<span className="size-3 rounded-full bg-[#ff5f57] ring-1 ring-black/10 ring-inset" />
-			<span className="size-3 rounded-full bg-[#febc2e] ring-1 ring-black/10 ring-inset" />
-			<span className="size-3 rounded-full bg-[#28c840] ring-1 ring-black/10 ring-inset" />
-		</div>
-	);
-}
-
 function ProjectPanel({ projectKey }: { projectKey: ProjectKey }) {
 	const t = useTranslations("projects");
 	const title = t(`items.${projectKey}.title`);
 	const description = t(`items.${projectKey}.description`);
-	const outcome = t(`items.${projectKey}.outcome`);
 	const askAbout = t("askAbout");
 	const askPrefill = t("askPrefill", { title });
 	const tech = projectTech[projectKey];
@@ -140,9 +126,9 @@ function ProjectPanel({ projectKey }: { projectKey: ProjectKey }) {
 			animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
 			exit={{ opacity: 0, y: -6, filter: "blur(2px)" }}
 			transition={appleSpringSnappy}
-			className="space-y-6 sm:space-y-8 md:space-y-10"
+			className="space-y-2 sm:space-y-4"
 		>
-			<div className="hidden px-4 pt-4 sm:px-6 sm:pt-6 md:block md:px-8 md:pt-8">
+			<div className="px-3 pt-3 sm:px-6 sm:pt-6 md:px-8 md:pt-8">
 				<ProjectScreenshot projectKey={projectKey} title={title} />
 			</div>
 
@@ -152,16 +138,6 @@ function ProjectPanel({ projectKey }: { projectKey: ProjectKey }) {
 					{description}
 				</p>
 
-				<p className="flex items-start gap-2 rounded-[3px] border-l-2 border-[var(--c-accent)] bg-[var(--c-accent-wash)] px-3.5 py-2.5 text-sm leading-relaxed text-[var(--c-accent-ink)]">
-					<span
-						className="symbol mt-0.5 shrink-0"
-						style={{ fontSize: 18 }}
-						aria-hidden
-					>
-						check
-					</span>
-					<span>{outcome}</span>
-				</p>
 
 				<div className="flex flex-wrap items-center gap-2 pt-1">
 					{tech.map((item) => (
@@ -230,10 +206,9 @@ export function ProjectsSection() {
 							aria-label={t("label")}
 							aria-orientation="horizontal"
 							onKeyDown={handleTabListKeyDown}
-							className="flex items-end border-b border-border px-2 sm:px-4"
+							className="flex items-center border-b border-border px-2 py-2 sm:px-3"
 						>
-							<WindowControls />
-							<div className="-mb-px flex min-w-0 flex-1 items-end overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] sm:gap-1 [&::-webkit-scrollbar]:hidden">
+							<div className="tab-scroll flex min-w-0 flex-1 items-center gap-1 overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
 								{projectKeys.map((key, index) => (
 									<ProjectTab
 										key={key}

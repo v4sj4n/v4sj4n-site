@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Næsta kynslóð námsstjórnunarkerfa (LMS) hannað til að umbreyta því hvernig nemendur læra og kennarar kenna. OptimoLMS nýtir gervigreind til að draga sjálfkrafa saman löng skjöl, vinna lykilhugtök úr kynningum, búa til persónulegt námsefni og veita tafarlausa aðstoð hvenær sem nemendur þurfa hjálp. Með því að minnka tímann sem fer í að leita að efni skapar það snjallari og skilvirkari námsupplifun.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -119,7 +119,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Hafa samband",

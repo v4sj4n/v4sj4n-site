@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "学生の学び方と教育者の教え方を変革するために設計された、次世代の学習管理システム（LMS）。OptimoLMSはAIを活用して、長い文書を自動的に要約し、プレゼンテーションから主要な概念を抽出し、パーソナライズされた学習教材を生成し、学生が助けを必要とするときはいつでも即座にサポートを提供します。コンテンツの検索に費やす時間を削減し、エンゲージメントを高めることで、教師と学習者の両方にスマートで効率的な学習体験をもたらします。",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "お問い合わせ",

@@ -5,12 +5,12 @@ import type { ReactNode } from "react";
 import { appleEase, disclosureSpring } from "@/lib/motion";
 
 const fadeUp: Variants = {
-	hidden: { opacity: 0, y: 32, filter: "blur(4px)" },
+	hidden: { opacity: 0, y: 12, filter: "blur(4px)" },
 	visible: {
 		opacity: 1,
 		y: 0,
 		filter: "blur(0px)",
-		transition: { duration: 0.8, ease: appleEase },
+		transition: { duration: 0.5, ease: appleEase },
 	},
 };
 
@@ -18,7 +18,7 @@ const fadeIn: Variants = {
 	hidden: { opacity: 0 },
 	visible: {
 		opacity: 1,
-		transition: { duration: 0.8, ease: appleEase },
+		transition: { duration: 0.5, ease: appleEase },
 	},
 };
 

@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Ein Learning Management System (LMS) der nächsten Generation, das entwickelt wurde, um das Lernen für Studierende und das Lehren für Dozenten zu transformieren. OptimoLMS nutzt KI, um lange Dokumente automatisch zusammenzufassen, Kernkonzepte aus Präsentationen zu extrahieren, personalisierte Lernmaterialien zu generieren und sofortige Unterstützung zu bieten, wann immer Studierende Hilfe benötigen. Durch die Reduzierung der Suchzeit nach Inhalten und die Steigerung des Engagements schafft es eine intelligentere, effizientere Lernerfahrung.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -115,7 +115,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Kontakt aufnehmen",

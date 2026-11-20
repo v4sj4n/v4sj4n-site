@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "ระบบบริหารจัดการการเรียนรู้ยุคใหม่ (LMS) ที่ออกแบบมาเพื่อพลิกโฉมวิธีการเรียนของนักเรียนและวิธีสอนของครู OptimoLMS ใช้ประโยชน์จาก AI ในการสรุปเอกสารที่มีความยาวโดยอัตโนมัติ สกัดแนวคิดหลักจากงานนำเสนอ สร้างสื่อการเรียนรู้ส่วนบุคคล และให้ความช่วยเหลือในทันทีเมื่อนักเรียนต้องการ ด้วยการลดเวลาที่ต้องเสียไปกับการค้นหาเนื้อหาและเพิ่มการมีส่วนร่วม จึงสร้างประสบการณ์การเรียนรู้ที่ชาญฉลาดและมีประสิทธิภาพมากขึ้นสำหรับทั้งผู้สอนและผู้เรียน",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "ติดต่อฉัน",

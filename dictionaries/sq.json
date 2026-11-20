@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Një Sistem i Menaxhimit të Të Nxënit (LMS) i gjeneratës së ardhshme i krijuar për të transformuar mënyrën se si studentët nxënë dhe edukatorët mësojnë. OptimoLMS përdor AI për të përmbledhur automatikisht dokumente të gjata, për të nxjerrë koncepte kyçe nga prezantimet, për të gjeneruar materiale mësimore të personalizuara dhe për të ofruar ndihmë të menjëhershme sa herë që studentët kanë nevojë. Duke reduktuar kohën e shpenzuar për të kërkuar nëpër përmbajtje dhe duke rritur angazhimin, ai krijon një përvojë më të zgjuar dhe më efikase të të nxënit si për mësuesit ashtu edhe për nxënësit.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -115,7 +115,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Kontaktoni",

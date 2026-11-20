@@ -62,7 +62,7 @@
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Neste generasjons læringsplattform (LMS) designet for å transformere måten studenter lærer og lærere underviser på. OptimoLMS bruker AI til å automatisk oppsummere lange dokumenter, hente ut kjernekonsepter fra presentasjoner, generere tilpasset studiemateriale og gi umiddelbar hjelp når studenter trenger det. Ved å redusere tiden som brukes på å lete etter innhold, skapes en mer intelligent og effektiv læringsopplevelse.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -111,7 +111,7 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Ta kontakt",

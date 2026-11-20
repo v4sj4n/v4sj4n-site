@@ -1,7 +1,7 @@
 {
 	"metadata": {
 		"title": "Vasjan Çupri, Full-stack Developer",
-		"description": "I help small teams turn tangled ideas into warm, working software — from AI study help students actually use to HR and chat tools that stay fast and simple."
+		"description": "I help small teams turn tangled ideas into warm, working software. From AI study help students actually use to HR and chat tools that stay fast and simple."
 	},
 	"nav": {
 		"home": "Home",
@@ -14,8 +14,8 @@
 		"badge": "Available for work",
 		"title": "I build friendly",
 		"titleAccent": "software that works.",
-		"description": "I help small teams turn tangled ideas into warm, working software — from AI study help students actually use to HR and chat tools that stay fast and simple.",
-		"resume": "View Resume",
+		"description": "I help small teams turn tangled ideas into warm, working software. From AI study help students actually use to HR and chat tools that stay fast and simple.",
+		"resume": "View resume",
 		"work": "See my work",
 		"scroll": "Scroll",
 		"proof": {
@@ -55,14 +55,14 @@
 		}
 	},
 	"projects": {
-		"label": "Selected Work",
+		"label": "Selected work",
 		"title": "Projects that",
 		"titleAccent": "solve real problems.",
 		"items": {
 			"optimolms": {
 				"title": "OptimoLMS",
 				"description": "Turns long course docs and decks into short AI summaries, key concepts, and study help, so students stop hunting and start learning.",
-				"outcome": "AI summaries for long course docs — live today"
+				"outcome": "AI summaries for long course docs, live today"
 			},
 			"hrSoftware": {
 				"title": "HR Software",
@@ -83,12 +83,12 @@
 		"mockups": {
 			"optimolms": {
 				"courses": ["Intro to Biology", "Calculus II", "World History"],
-				"aiSummary": "AI Summary",
+				"aiSummary": "AI summary",
 				"askPlaceholder": "Ask about Chapter 4…"
 			},
 			"hrSoftware": {
 				"employees": "Employees",
-				"openRoles": "Open Roles",
+				"openRoles": "Open roles",
 				"attendance": "Attendance",
 				"applied": "Applied",
 				"interview": "Interview",
@@ -111,29 +111,29 @@
 			}
 		},
 		"askAbout": "Ask about this build",
-		"askPrefill": "Hi Vasjan — I’d like to hear more about {title}."
+		"askPrefill": "Hi Vasjan, I’d like to hear more about {title}."
 	},
 	"contact": {
 		"label": "Get in touch",
 		"title": "Let's create",
 		"titleAccent": "something great.",
-		"description": "I'm currently accepting freelance projects and collaboration opportunities. Feel free to reach out through any channel below.",
+		"description": "I'm taking on freelance projects and collaborations. Reach out through any channel below.",
 		"channels": {
 			"linkedin": {
 				"label": "LinkedIn",
-				"description": "Professional profile & network."
+				"description": "Professional profile and network"
 			},
 			"github": {
 				"label": "GitHub",
-				"description": "All my code and projects."
+				"description": "All my code and projects"
 			},
 			"email": {
 				"label": "Email",
-				"description": "Direct to my inbox."
+				"description": "Straight to my inbox"
 			},
 			"twitter": {
 				"label": "X (Twitter)",
-				"description": "Thoughts & updates."
+				"description": "Thoughts and updates"
 			}
 		},
 		"form": {
@@ -142,18 +142,18 @@
 			"name": "Name",
 			"namePlaceholder": "Your name",
 			"email": "Email",
-			"emailPlaceholder": "your@email.com",
+			"emailPlaceholder": "name@example.com",
 			"message": "Message",
-			"messagePlaceholder": "Tell me about your project...",
-			"submit": "Send Message",
-			"submitting": "Sending...",
-			"success": "Message sent! I'll get back to you within 24 hours.",
-			"error": "Something went wrong. Please try again.",
-			"nameTooShort": "Name must be at least 2 characters.",
-			"invalidEmail": "Please enter a valid email address.",
-			"messageTooShort": "Message must be at least 4 words.",
-			"turnstileError": "Verification failed. Please try again.",
-			"successTitle": "Message received!",
+			"messagePlaceholder": "What are you building, and when do you need it?",
+			"submit": "Send message",
+			"submitting": "Sending…",
+			"success": "Message sent. I'll reply within 24 hours.",
+			"error": "Unable to send your message. Check your connection and try again.",
+			"nameTooShort": "Enter a name with at least 2 characters.",
+			"invalidEmail": "Enter an email address like name@example.com.",
+			"messageTooShort": "Write at least 4 words so I know what you need.",
+			"turnstileError": "Unable to confirm you're human. Refresh the page and try again.",
+			"successTitle": "Message received",
 			"receivedMessageLabel": "Your message",
 			"sendAnother": "Send another message",
 			"wordCount": "{count} / 4 words minimum"

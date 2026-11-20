@@ -105,8 +105,8 @@ export function ContactSection() {
 										href={href}
 										target={key === "email" ? undefined : "_blank"}
 										rel={key === "email" ? undefined : "noopener noreferrer"}
-										aria-label={`${t(`channels.${key}.label`)} — ${t(`channels.${key}.description`)}`}
-										className="contact-channel contact-channel-icon group flex h-full w-full items-center gap-3 px-4 py-3 text-left active:scale-[0.98]"
+										aria-label={`${t(`channels.${key}.label`)}: ${t(`channels.${key}.description`)}`}
+										className="contact-channel contact-channel-icon group flex h-full w-full items-center gap-3 px-4 py-3 text-start active:scale-[0.98]"
 									>
 										<Icon className="size-5 shrink-0 text-muted-foreground transition-colors duration-150 group-hover:text-foreground" />
 										<span className="min-w-0 flex-1">

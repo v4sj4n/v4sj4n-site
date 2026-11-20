@@ -11,7 +11,7 @@ type MockupProps = {
 /* Shared surface vocabulary — hairlines over boxes, flat text bars,
    accent reserved for one or two signals per screen. */
 const hairline = "border-[var(--c-line)]";
-const pane = `rounded-[3px] border ${hairline} bg-[var(--c-main)]`;
+const pane = `rounded-[6px] border ${hairline} bg-[var(--c-main)]`;
 const activeRow =
 	"bg-[var(--c-card-high)] text-[var(--c-ink)] shadow-[inset_2px_0_0_var(--c-accent)]";
 const idleRow = "text-[var(--c-muted)]";
@@ -24,20 +24,18 @@ function BrowserFrame({
 }: MockupProps & { children: ReactNode }) {
 	return (
 		<div
-			className="feature-media relative aspect-[3/2] w-full overflow-hidden bg-[var(--c-card)] sm:aspect-[16/9] lg:aspect-[21/9]"
+			className={`relative aspect-[4/3] w-full overflow-hidden rounded-[10px] border ${hairline} bg-[var(--c-main)] sm:aspect-[16/9] lg:aspect-[21/9]`}
 			aria-hidden="true"
 		>
 			<div className="absolute inset-0 flex flex-col overflow-hidden leading-normal">
 				<div
 					className={`flex h-6 shrink-0 items-center gap-2 border-b ${hairline} px-2.5 sm:h-8 sm:px-3.5`}
 				>
-					<span className="size-1.5 rotate-45 bg-[var(--c-accent)] sm:size-2" />
 					<span className="text-[8px] font-semibold tracking-wide text-[var(--c-ink)] sm:text-[11px]">
 						{title}
 					</span>
 					<span className="hidden h-1.5 w-16 rounded-[1px] bg-[var(--c-ink)]/[0.07] sm:block" />
-					<span className="ml-auto flex items-center gap-1.5 text-[7px] text-[var(--c-faint)] sm:text-[9px]">
-						<span className="size-1 rounded-full bg-[var(--c-accent)] sm:size-1.5" />
+					<span className="ms-auto flex items-center gap-1.5 text-[7px] text-[var(--c-faint)] sm:text-[9px]">
 						<span className="font-mono">v2.4</span>
 					</span>
 				</div>
@@ -63,7 +61,7 @@ export function OptimoLmsMockup({ accent, title }: MockupProps) {
 		<BrowserFrame accent={accent} title={title}>
 			<div className="flex h-full">
 				<aside
-					className={`flex w-[26%] shrink-0 flex-col border-r ${hairline} py-2 sm:w-[24%] sm:py-3`}
+					className={`flex w-[26%] shrink-0 flex-col border-e ${hairline} py-2 sm:w-[24%] sm:py-3`}
 				>
 					<p className={`${label} mb-1.5 px-2.5 sm:mb-2 sm:px-3.5`}>Courses</p>
 					{courses.map((course, i) => (
@@ -92,7 +90,7 @@ export function OptimoLmsMockup({ accent, title }: MockupProps) {
 							<Line className="w-20 sm:w-28" />
 						</div>
 						<span
-							className={`rounded-[2px] border px-1.5 py-0.5 text-[7px] font-semibold uppercase tracking-wider text-[var(--c-accent-ink)] sm:text-[9px] ${hairline}`}
+							className={`rounded-[4px] border px-1.5 py-0.5 text-[7px] font-semibold uppercase tracking-wider text-[var(--c-accent-ink)] sm:text-[9px] ${hairline}`}
 						>
 							{t("aiSummary")}
 						</span>
@@ -102,7 +100,7 @@ export function OptimoLmsMockup({ accent, title }: MockupProps) {
 						<Line className="w-full" />
 						<Line className="w-[94%]" />
 						<Line className="w-[81%]" />
-						<div className="!mt-2.5 border-l-2 border-[var(--c-accent)] pl-2 sm:!mt-3.5 sm:pl-3">
+						<div className="!mt-2.5 border-s-2 border-[var(--c-accent)] ps-2 sm:!mt-3.5 sm:ps-3">
 							<p className={`${label} mb-1`}>Key concepts</p>
 							<Line className="w-[88%]" />
 							<Line className="mt-1 w-[64%]" />
@@ -115,7 +113,7 @@ export function OptimoLmsMockup({ accent, title }: MockupProps) {
 						<span className="truncate text-[8px] text-[var(--c-faint)] sm:text-[10px]">
 							{t("askPlaceholder")}
 						</span>
-						<span className="ml-auto font-mono text-[7px] text-[var(--c-faint)] sm:text-[9px]">
+						<span className="ms-auto font-mono text-[7px] text-[var(--c-faint)] sm:text-[9px]">
 							↵
 						</span>
 					</div>
@@ -145,7 +143,7 @@ export function HrSoftwareMockup({ accent, title }: MockupProps) {
 		<BrowserFrame accent={accent} title={title}>
 			<div className="flex h-full flex-col gap-2 p-2.5 sm:gap-3 sm:p-3.5">
 				<div
-					className={`grid grid-cols-3 divide-x ${hairline} divide-[var(--c-line)] rounded-[3px] border bg-[var(--c-main)]`}
+					className={`grid grid-cols-3 divide-x ${hairline} divide-[var(--c-line)] rounded-[6px] border bg-[var(--c-main)]`}
 				>
 					{stats.map((stat) => (
 						<div key={stat.label} className="px-2 py-1.5 sm:px-3 sm:py-2">
@@ -196,7 +194,7 @@ export function HrSoftwareMockup({ accent, title }: MockupProps) {
 					</div>
 
 					<aside
-						className={`hidden w-[30%] shrink-0 border-l ${hairline} pl-2.5 sm:block sm:pl-3.5`}
+						className={`hidden w-[30%] shrink-0 border-s ${hairline} ps-2.5 sm:block sm:ps-3.5`}
 					>
 						<p className={`${label} mb-2`}>Activity</p>
 						<ol className="space-y-2">
@@ -224,7 +222,7 @@ export function MomentsMockup({ accent, title }: MockupProps) {
 		<BrowserFrame accent={accent} title={title}>
 			<div className="flex h-full">
 				<aside
-					className={`flex w-[24%] shrink-0 flex-col border-r ${hairline} py-2 sm:py-3`}
+					className={`flex w-[24%] shrink-0 flex-col border-e ${hairline} py-2 sm:py-3`}
 				>
 					<p className={`${label} mb-1.5 px-2.5 sm:mb-2 sm:px-3.5`}>Groups</p>
 					{groups.map((group, i) => (
@@ -235,7 +233,7 @@ export function MomentsMockup({ accent, title }: MockupProps) {
 							}`}
 						>
 							<span
-								className={`flex size-3.5 shrink-0 items-center justify-center rounded-[2px] border ${hairline} text-[7px] font-semibold sm:size-4 sm:text-[8px]`}
+								className={`flex size-3.5 shrink-0 items-center justify-center rounded-[4px] border ${hairline} text-[7px] font-semibold sm:size-4 sm:text-[8px]`}
 							>
 								{group[0]}
 							</span>
@@ -260,7 +258,7 @@ export function MomentsMockup({ accent, title }: MockupProps) {
 						{[0, 1, 2, 3].map((i) => (
 							<div
 								key={i}
-								className={`relative overflow-hidden rounded-[2px] border ${hairline} ${
+								className={`relative overflow-hidden rounded-[4px] border ${hairline} ${
 									i === 0 ? "col-span-2 row-span-2" : ""
 								}`}
 								style={{
@@ -276,7 +274,7 @@ export function MomentsMockup({ accent, title }: MockupProps) {
 							</div>
 						))}
 						<div
-							className={`flex items-center justify-center rounded-[2px] border border-dashed ${hairline} font-mono text-[8px] text-[var(--c-faint)] sm:text-[10px]`}
+							className={`flex items-center justify-center rounded-[4px] border border-dashed ${hairline} font-mono text-[8px] text-[var(--c-faint)] sm:text-[10px]`}
 						>
 							+7
 						</div>
@@ -295,7 +293,7 @@ export function VasChatMockup({ accent, title }: MockupProps) {
 		<BrowserFrame accent={accent} title={title}>
 			<div className="flex h-full">
 				<aside
-					className={`flex w-[28%] shrink-0 flex-col border-r ${hairline} py-2 sm:py-3`}
+					className={`flex w-[28%] shrink-0 flex-col border-e ${hairline} py-2 sm:py-3`}
 				>
 					<p
 						className={`${label} mb-1.5 flex items-center justify-between px-2.5 sm:mb-2 sm:px-3.5`}
@@ -325,23 +323,23 @@ export function VasChatMockup({ accent, title }: MockupProps) {
 				<main className="flex min-w-0 flex-1 flex-col gap-2 p-2.5 sm:gap-3 sm:p-3.5">
 					<div className="flex items-center gap-2">
 						<span
-							className={`rounded-[2px] border ${hairline} px-1.5 py-0.5 font-mono text-[7px] text-[var(--c-ink)] sm:text-[9px]`}
+							className={`rounded-[4px] border ${hairline} px-1.5 py-0.5 font-mono text-[7px] text-[var(--c-ink)] sm:text-[9px]`}
 						>
 							{t("claudeModel")} ▾
 						</span>
-						<span className="ml-auto font-mono text-[7px] text-[var(--c-faint)] sm:text-[9px]">
+						<span className="ms-auto font-mono text-[7px] text-[var(--c-faint)] sm:text-[9px]">
 							1.2k tok · $0.004
 						</span>
 					</div>
 
 					<div className="flex min-h-0 flex-1 flex-col justify-end gap-1.5 sm:gap-2.5">
 						<div
-							className={`max-w-[70%] self-end space-y-1 rounded-[3px] border ${hairline} bg-[var(--c-card-high)] px-2 py-1.5 sm:px-3 sm:py-2`}
+							className={`max-w-[70%] self-end space-y-1 rounded-[6px] border ${hairline} bg-[var(--c-card-high)] px-2 py-1.5 sm:px-3 sm:py-2`}
 						>
 							<Line className="w-24 sm:w-32" />
 							<Line className="w-16 sm:w-24" />
 						</div>
-						<div className="max-w-[82%] space-y-1 border-l-2 border-[var(--c-accent)] py-0.5 pl-2 sm:pl-3">
+						<div className="max-w-[82%] space-y-1 border-s-2 border-[var(--c-accent)] py-0.5 ps-2 sm:ps-3">
 							<Line className="w-full" />
 							<Line className="w-[92%]" />
 							<Line className="w-[70%]" />

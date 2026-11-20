@@ -96,14 +96,14 @@ export function Navbar() {
 		<>
 			<a
 				href="#main"
-				className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-primary-foreground"
+				className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:z-[60] focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:text-primary-foreground"
 			>
 				Skip to content
 			</a>
 			<motion.header
 				initial={{ y: -16, opacity: 0 }}
 				animate={{ y: hidden ? "-110%" : 0, opacity: 1 }}
-				transition={{ duration: 0.5, ease: appleEase }}
+				transition={{ duration: 0.25, ease: appleEase }}
 				className="site-header"
 			>
 				<nav
@@ -115,7 +115,7 @@ export function Navbar() {
 						href="/"
 						aria-label="Home"
 						onClick={handleLogoClick}
-						className="group shrink-0 rounded-full px-3 py-1.5 transition-all duration-150 hover:bg-[rgba(22,56,44,0.08)] dark:hover:bg-white/10"
+						className="group shrink-0 rounded-full px-3 py-1.5 transition-colors duration-150 hover:bg-[var(--c-hover)]"
 					>
 						<span
 							className="whitespace-nowrap text-[15px] text-foreground"
