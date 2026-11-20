@@ -5,7 +5,7 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 import { routing } from "@/i18n/routing";
 import "./paper.css";
 
-// v2 type: Raleway for every sans role (headings, labels, links),
+// Type: Raleway for every sans role (headings, labels, links),
 // Merriweather for reading text.
 const merriweather = Merriweather({
 	subsets: ["latin", "latin-ext", "vietnamese"],
