@@ -85,7 +85,6 @@
 	--destructive: #c5221f;
 	--destructive-foreground: #fff;
 
-
 	/* Shape / space / layout */
 	--breakpoint-max: 1728px;
 	--breakpoint-xl: 1600px;
@@ -190,10 +189,10 @@
 		var(--font-display-face), var(--font-alexandria), -apple-system,
 		BlinkMacSystemFont, sans-serif;
 	--agy-body-font:
-		var(--font-body-face), var(--font-alexandria), -apple-system, BlinkMacSystemFont,
-		"Segoe UI", sans-serif;
-	--agy-code: var(--font-mono-face), ui-monospace, SFMono-Regular, Menlo,
-		monospace;
+		var(--font-body-face), var(--font-alexandria), -apple-system,
+		BlinkMacSystemFont, "Segoe UI", sans-serif;
+	--agy-code:
+		var(--font-mono-face), ui-monospace, SFMono-Regular, Menlo, monospace;
 	/* Self-hosted subset (see @font-face "Site Symbols" above) — same
 	   Google Symbols design language, no runtime Google request. */
 	--agy-icons: "Site Symbols";
@@ -244,7 +243,6 @@
 	--accent-foreground: var(--c-accent-contrast);
 	--destructive: #f28b82;
 	--destructive-foreground: var(--c-main);
-
 }
 
 @theme inline {
@@ -1195,8 +1193,8 @@ button[type="submit"] {
 .agy-btn,
 .button,
 .contact-channel {
-	transition-property: background-color, border-color, color, box-shadow,
-		transform;
+	transition-property:
+		background-color, border-color, color, box-shadow, transform;
 	transition-duration: 150ms, 150ms, 150ms, 150ms, 160ms;
 	transition-timing-function: ease, ease, ease, ease, var(--ease-out-quint);
 }

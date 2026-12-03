@@ -1,0 +1,418 @@
+/* Editorial Swiss-Neobrutalism (/en/neo): archival bone paper, jet ink rules, signal vermilion accent. */
+
+.brutal {
+	--b-bg: #f4f1ea;
+	--b-surface: #eae5d9;
+	--b-elevated: #fbf9f5;
+	--b-ink: #121212;
+	--b-muted: #4a4843;
+	--b-accent: #e63917;
+	--b-accent-ink: #fbf9f5;
+	--b-border: #121212;
+	--b-shadow: 5px 5px 0px #121212;
+	--b-shadow-hover: 3px 3px 0px #121212;
+	--b-shadow-lg: 6px 6px 0px #121212;
+
+	/* Map SelectedWorkStage & ContactForm tokens */
+	--s-bg: var(--b-bg);
+	--s-surface: var(--b-surface);
+	--s-elevated: var(--b-elevated);
+	--s-ink: var(--b-ink);
+	--s-muted: var(--b-muted);
+	--s-rule: var(--b-border);
+	--s-accent: var(--b-accent);
+	--s-accent-wash: rgba(230, 57, 23, 0.1);
+	--s-cta-bg: var(--b-accent);
+	--s-cta-ink: var(--b-accent-ink);
+
+	--stage-surface: var(--b-surface);
+	--stage-elevated: var(--b-elevated);
+	--stage-ink: var(--b-ink);
+	--stage-muted: var(--b-muted);
+	--stage-rule: var(--b-border);
+	--stage-accent: var(--b-accent);
+	--stage-accent-wash: rgba(230, 57, 23, 0.1);
+	--stage-cta-ink: var(--b-accent-ink);
+
+	--text-heading: 1.5rem;
+	--text-body: 1rem;
+	--text-sm: 0.875rem;
+
+	min-height: 100vh;
+	background: var(--b-bg);
+	color: var(--b-ink);
+	font-family:
+		var(--font-body-face), var(--font-alexandria), system-ui, sans-serif;
+	font-size: var(--text-body);
+	line-height: 1.6;
+}
+
+.dark .brutal {
+	--b-bg: #121211;
+	--b-surface: #1b1b19;
+	--b-elevated: #22221f;
+	--b-ink: #f4f1ea;
+	--b-muted: #b5b0a4;
+	--b-accent: #ff5636;
+	--b-accent-ink: #121211;
+	--b-border: #f4f1ea;
+	--b-shadow: 5px 5px 0px #ff5636;
+	--b-shadow-hover: 3px 3px 0px #ff5636;
+	--b-shadow-lg: 6px 6px 0px #ff5636;
+	--s-accent-wash: rgba(255, 86, 54, 0.14);
+	--stage-accent-wash: rgba(255, 86, 54, 0.14);
+}
+
+.brutal-wrap {
+	width: 100%;
+	max-width: 78rem;
+	margin-inline: auto;
+	padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Header — clean architectural bar */
+.brutal-header {
+	position: sticky;
+	top: 0;
+	z-index: 40;
+	background: var(--b-bg);
+	border-bottom: 2px solid var(--b-border);
+}
+
+.brutal-header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	height: 4.5rem;
+}
+
+.brutal-brand {
+	font-family: var(--font-display-face), var(--font-alexandria), sans-serif;
+	font-size: 1.375rem;
+	font-weight: 800;
+	letter-spacing: -0.03em;
+	color: var(--b-ink);
+	text-decoration: none;
+}
+
+.brutal-brand span {
+	color: var(--b-accent);
+}
+
+.brutal-nav {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+}
+
+.brutal-nav a {
+	font-size: var(--text-sm);
+	font-weight: 600;
+	color: var(--b-ink);
+	text-decoration: none;
+	padding-bottom: 0.15rem;
+	border-bottom: 2px solid transparent;
+	transition:
+		border-color 140ms ease,
+		color 140ms ease;
+}
+
+.brutal-nav a:hover {
+	border-bottom-color: var(--b-accent);
+}
+
+/* Full-screen architectural hero directly on canvas */
+.brutal-hero {
+	min-height: calc(100dvh - 4.5rem);
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	padding-block: clamp(3rem, 7vh, 5rem);
+}
+
+.brutal-hero-stack {
+	display: flex;
+	flex-direction: column;
+	gap: 3rem;
+}
+
+.brutal-display {
+	font-family: var(--font-display-face), var(--font-alexandria), sans-serif;
+	font-size: clamp(3.35rem, 8.8vw, 7.25rem);
+	font-weight: 800;
+	line-height: 0.92;
+	letter-spacing: -0.045em;
+	max-width: 15ch;
+	color: var(--b-ink);
+}
+
+.brutal-display-accent {
+	color: var(--b-accent);
+}
+
+.brutal-hero-ledger {
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	padding-top: 2rem;
+	border-top: 2px solid var(--b-border);
+}
+
+@media (min-width: 820px) {
+	.brutal-hero-ledger {
+		flex-direction: row;
+		align-items: center;
+		justify-content: space-between;
+	}
+}
+
+.brutal-lede {
+	font-size: 1.0625rem;
+	font-weight: 500;
+	line-height: 1.6;
+	max-width: 44ch;
+	color: var(--b-muted);
+}
+
+.brutal-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.875rem;
+	padding-bottom: 6px;
+}
+
+.brutal-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.875rem 1.75rem;
+	border: 2px solid var(--b-border);
+	font-size: var(--text-sm);
+	font-weight: 700;
+	text-decoration: none;
+	cursor: pointer;
+	box-shadow: var(--b-shadow);
+	transition:
+		transform 140ms cubic-bezier(0.19, 1, 0.22, 1),
+		box-shadow 140ms cubic-bezier(0.19, 1, 0.22, 1),
+		background-color 140ms ease,
+		color 140ms ease;
+}
+
+.brutal-btn:hover {
+	transform: translate(2px, 2px);
+	box-shadow: var(--b-shadow-hover);
+}
+
+.brutal-btn:active {
+	transform: translate(5px, 5px);
+	box-shadow: none;
+}
+
+.brutal-btn-primary {
+	background: var(--b-accent);
+	color: var(--b-accent-ink);
+}
+
+.brutal-btn-secondary {
+	background: var(--b-elevated);
+	color: var(--b-ink);
+}
+
+/* Sections */
+.brutal-section {
+	padding-block: clamp(4.5rem, 8vw, 6.5rem);
+	border-top: 2px solid var(--b-border);
+}
+
+.brutal-section-title {
+	font-family: var(--font-display-face), var(--font-alexandria), sans-serif;
+	font-size: clamp(2rem, 4.2vw, 3.25rem);
+	font-weight: 800;
+	line-height: 1.02;
+	letter-spacing: -0.035em;
+	color: var(--b-ink);
+}
+
+.brutal-section-title span {
+	color: var(--b-muted);
+}
+
+/* SelectedWorkStage overrides for clean sharp brutalism */
+.brutal .work-tabs {
+	border: 2px solid var(--b-border);
+	border-radius: 2px;
+	background: var(--b-elevated);
+	padding: 0;
+	gap: 0;
+	overflow: hidden;
+}
+
+.brutal .work-tab {
+	border-radius: 0;
+	padding: 0.7rem 1.35rem;
+	font-weight: 700;
+	color: var(--b-ink);
+	border-right: 2px solid var(--b-border);
+}
+
+.brutal .work-tab:last-child {
+	border-right: none;
+}
+
+.brutal .work-tab-pill {
+	border-radius: 0;
+	background: var(--b-ink);
+	box-shadow: none;
+}
+
+.brutal .work-tab.is-active {
+	color: var(--b-bg);
+}
+
+.brutal .work-panel-visual {
+	border-radius: 2px;
+	border: 2px solid var(--b-border);
+	box-shadow: var(--b-shadow-lg);
+}
+
+.brutal .mockup-shell,
+.brutal .mockup-main,
+.brutal .mockup-kpi,
+.brutal .mockup-col,
+.brutal .mockup-card-mini,
+.brutal .mockup-feed-row,
+.brutal .mockup-moment-card,
+.brutal .mockup-moment-note,
+.brutal .mockup-highlight-box,
+.brutal .mockup-model-bar,
+.brutal .mockup-bubble-user,
+.brutal .mockup-bubble-ai,
+.brutal .mockup-input-bar {
+	border-radius: 2px;
+}
+
+/* Border-collapsed architectural channels grid */
+.brutal-channels {
+	margin-top: 2.5rem;
+	list-style: none;
+	padding: 0;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+	border-top: 2px solid var(--b-border);
+	border-left: 2px solid var(--b-border);
+}
+
+.brutal-channels li {
+	border-right: 2px solid var(--b-border);
+	border-bottom: 2px solid var(--b-border);
+}
+
+.brutal-channel-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	padding: 1.65rem;
+	height: 100%;
+	background: var(--b-elevated);
+	text-decoration: none;
+	transition:
+		background-color 140ms ease,
+		color 140ms ease;
+}
+
+.brutal-channel-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 0.75rem;
+}
+
+.brutal-channel-icon {
+	width: 1.35rem;
+	height: 1.35rem;
+	color: var(--b-ink);
+}
+
+.brutal-channel-label {
+	font-family: var(--font-display-face), var(--font-alexandria), sans-serif;
+	font-size: 1.125rem;
+	font-weight: 800;
+	color: var(--b-ink);
+}
+
+.brutal-channel-desc {
+	font-size: var(--text-sm);
+	color: var(--b-muted);
+}
+
+.brutal-channel-card:hover {
+	background: var(--b-accent);
+	color: var(--b-accent-ink);
+}
+
+.brutal-channel-card:hover .brutal-channel-label,
+.brutal-channel-card:hover .brutal-channel-desc,
+.brutal-channel-card:hover svg {
+	color: var(--b-accent-ink);
+}
+
+/* Contact form */
+.brutal .studio-form,
+.brutal .studio-form-success {
+	border-top: 2px solid var(--b-border);
+}
+
+.brutal .studio-input {
+	border-radius: 2px;
+	border: 2px solid var(--b-border);
+	background: var(--b-elevated);
+}
+
+.brutal .studio-input:focus {
+	border-color: var(--b-accent);
+	box-shadow: 3px 3px 0px var(--b-border);
+}
+
+.brutal .studio-cta {
+	border-radius: 2px;
+	border: 2px solid var(--b-border);
+	background: var(--b-accent);
+	color: var(--b-accent-ink);
+	font-weight: 700;
+	box-shadow: var(--b-shadow);
+}
+
+.brutal .studio-cta:hover:not(:disabled) {
+	transform: translate(2px, 2px);
+	box-shadow: var(--b-shadow-hover);
+}
+
+.brutal .studio-cta:active:not(:disabled) {
+	transform: translate(5px, 5px);
+	box-shadow: none;
+}
+
+/* Footer */
+.brutal-footer {
+	border-top: 2px solid var(--b-border);
+	padding-block: 2rem;
+	font-size: var(--text-sm);
+	font-weight: 600;
+	background: var(--b-bg);
+}
+
+.brutal-footer-inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.brutal-footer a {
+	color: var(--b-ink);
+	text-decoration: none;
+	border-bottom: 2px solid var(--b-accent);
+	padding-bottom: 0.1rem;
+}
