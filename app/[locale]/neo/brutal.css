@@ -140,6 +140,11 @@
 	border-bottom-color: var(--b-accent);
 }
 
+.brutal-header[data-active-section="work"] .brutal-nav a[href="#work"],
+.brutal-header[data-active-section="contact"] .brutal-nav a[href="#contact"] {
+	border-bottom-color: var(--b-accent);
+}
+
 /* Full-screen architectural hero directly on canvas */
 .brutal-hero {
 	min-height: 100dvh;

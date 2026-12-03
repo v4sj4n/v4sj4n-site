@@ -6,9 +6,10 @@ import {
 	useReducedMotion,
 	useScroll,
 } from "motion/react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const morphEase = [0.19, 1, 0.22, 1] as const;
+const trackedSections = ["work", "contact"] as const;
 
 export function FloatingHeader({
 	children,
@@ -25,6 +26,9 @@ export function FloatingHeader({
 	const { scrollY } = useScroll();
 	const [hidden, setHidden] = useState(false);
 	const [scrolled, setScrolled] = useState(false);
+	const [activeSection, setActiveSection] = useState<
+		"top" | "work" | "contact"
+	>("top");
 
 	useMotionValueEvent(scrollY, "change", (latest) => {
 		const prev = scrollY.getPrevious() ?? 0;
@@ -42,6 +46,53 @@ export function FloatingHeader({
 		}
 	});
 
+	useEffect(() => {
+		const sections = trackedSections
+			.map((id) => document.getElementById(id))
+			.filter((el): el is HTMLElement => el !== null);
+		if (sections.length === 0) return;
+
+		const observer = new IntersectionObserver(
+			(entries) => {
+				for (const entry of entries) {
+					if (!entry.isIntersecting) continue;
+					const id = entry.target.id as "work" | "contact";
+					setActiveSection(id);
+					if (window.location.hash !== `#${id}`) {
+						history.replaceState(null, "", `#${id}`);
+					}
+				}
+			},
+			{ rootMargin: "-35% 0px -55% 0px", threshold: 0 },
+		);
+
+		for (const section of sections) observer.observe(section);
+
+		const clearHashInHero = () => {
+			const first = sections[0];
+			if (!first) return;
+			const firstTop = first.getBoundingClientRect().top + window.scrollY;
+			if (window.scrollY < firstTop - window.innerHeight * 0.45) {
+				setActiveSection("top");
+				if (window.location.hash !== "") {
+					history.replaceState(
+						null,
+						"",
+						window.location.pathname + window.location.search,
+					);
+				}
+			}
+		};
+
+		clearHashInHero();
+		window.addEventListener("scroll", clearHashInHero, { passive: true });
+
+		return () => {
+			observer.disconnect();
+			window.removeEventListener("scroll", clearHashInHero);
+		};
+	}, []);
+
 	const isBrutal = variant === "brutal";
 
 	return (
@@ -54,6 +105,7 @@ export function FloatingHeader({
 			}}
 			transition={{ duration: 0.42, ease: morphEase }}
 			data-scrolled={scrolled ? "true" : "false"}
+			data-active-section={activeSection}
 			className={className}
 		>
 			<motion.div

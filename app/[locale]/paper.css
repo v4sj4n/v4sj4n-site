@@ -120,6 +120,12 @@
 	color: var(--s-ink);
 }
 
+.studio-header[data-active-section="work"] .studio-nav a[href="#work"],
+.studio-header[data-active-section="contact"] .studio-nav a[href="#contact"] {
+	color: var(--s-ink);
+	font-weight: 600;
+}
+
 /* Full-bleed hero surface bleeding to y = 0 */
 .studio-hero {
 	min-height: 100dvh;
