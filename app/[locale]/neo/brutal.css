@@ -70,20 +70,39 @@
 	padding-inline: clamp(1.25rem, 4vw, 3rem);
 }
 
-/* Header — clean architectural bar */
+/* Header — morphs from full-width bar into a compact floating Swiss-Neobrutalist dock */
 .brutal-header {
-	position: sticky;
+	position: fixed;
 	top: 0;
+	left: 0;
+	right: 0;
 	z-index: 40;
-	background: var(--b-bg);
-	border-bottom: 2px solid var(--b-border);
+	pointer-events: none;
 }
 
 .brutal-header-inner {
+	pointer-events: auto;
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	height: 4.5rem;
+	background: var(--b-bg);
+	border-bottom: 2px solid var(--b-border);
+	border-left: 2px solid transparent;
+	border-right: 2px solid transparent;
+	border-top: 2px solid transparent;
+	transition:
+		box-shadow 240ms ease,
+		border-color 240ms ease,
+		background-color 240ms ease;
+}
+
+.brutal-header[data-scrolled="true"] {
+	padding-inline: 1rem;
+}
+
+.brutal-header[data-scrolled="true"] .brutal-header-inner {
+	border: 2px solid var(--b-border);
+	box-shadow: var(--b-shadow);
 }
 
 .brutal-brand {
@@ -123,11 +142,12 @@
 
 /* Full-screen architectural hero directly on canvas */
 .brutal-hero {
-	min-height: calc(100dvh - 4.5rem);
+	min-height: 100dvh;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-	padding-block: clamp(3rem, 7vh, 5rem);
+	padding-top: 6rem;
+	padding-bottom: clamp(3rem, 7vh, 5rem);
 }
 
 .brutal-hero-stack {
@@ -358,11 +378,6 @@
 }
 
 /* Contact form */
-.brutal .studio-form,
-.brutal .studio-form-success {
-	border-top: 2px solid var(--b-border);
-}
-
 .brutal .studio-input {
 	border-radius: 2px;
 	border: 2px solid var(--b-border);

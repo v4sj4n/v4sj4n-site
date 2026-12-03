@@ -6,6 +6,7 @@ import {
 	GsapStaggerList,
 } from "@/components/AppleMotion";
 import { ContactForm } from "@/components/ContactForm";
+import { FloatingHeader } from "@/components/FloatingHeader";
 import {
 	SelectedWorkStage,
 	type WorkItem,
@@ -118,18 +119,20 @@ export default async function NeoPage({ params }: Props) {
 
 	return (
 		<div className="brutal">
-			<header className="brutal-header">
-				<div className="brutal-wrap brutal-header-inner">
-					<a href="#top" className="brutal-brand">
-						Vasjan Çupri<span>.</span>
-					</a>
-					<nav aria-label="Primary" className="brutal-nav">
-						<a href="#work">{nav("projects")}</a>
-						<a href="#contact">{nav("contact")}</a>
-						<ThemeToggle />
-					</nav>
-				</div>
-			</header>
+			<FloatingHeader
+				className="brutal-header"
+				innerClassName="brutal-wrap brutal-header-inner"
+				variant="brutal"
+			>
+				<a href="#top" className="brutal-brand">
+					Vasjan Çupri<span>.</span>
+				</a>
+				<nav aria-label="Primary" className="brutal-nav">
+					<a href="#work">{nav("projects")}</a>
+					<a href="#contact">{nav("contact")}</a>
+					<ThemeToggle />
+				</nav>
+			</FloatingHeader>
 
 			<main id="main">
 				<section id="top" className="brutal-hero">
@@ -196,6 +199,9 @@ export default async function NeoPage({ params }: Props) {
 							</h2>
 							<p className="brutal-lede">{c("description")}</p>
 						</AppleReveal>
+						<AppleReveal delay={0.06}>
+							<ContactForm />
+						</AppleReveal>
 						<GsapStaggerList className="brutal-channels">
 							{channels.map(({ key, href }) => (
 								<GsapStaggerItem key={key}>
@@ -219,9 +225,6 @@ export default async function NeoPage({ params }: Props) {
 								</GsapStaggerItem>
 							))}
 						</GsapStaggerList>
-						<AppleReveal delay={0.1}>
-							<ContactForm />
-						</AppleReveal>
 					</div>
 				</section>
 			</main>

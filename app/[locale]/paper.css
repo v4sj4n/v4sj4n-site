@@ -58,20 +58,39 @@
 	padding-inline: clamp(1.25rem, 4vw, 3rem);
 }
 
-/* Header — single compact line, strong wordmark */
+/* Header — morphs from full-width bar at y=0 into a centered floating pill */
 .studio-header {
-	position: sticky;
+	position: fixed;
 	top: 0;
+	left: 0;
+	right: 0;
 	z-index: 40;
-	background: color-mix(in srgb, var(--s-bg) 86%, transparent);
-	backdrop-filter: blur(12px);
+	pointer-events: none;
 }
 
 .studio-header-inner {
+	pointer-events: auto;
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
-	height: 4.5rem;
+	border: 1px solid transparent;
+	background: transparent;
+	transition:
+		background-color 260ms ease,
+		border-color 260ms ease,
+		box-shadow 260ms ease,
+		backdrop-filter 260ms ease;
+}
+
+.studio-header[data-scrolled="true"] {
+	padding-inline: 1rem;
+}
+
+.studio-header[data-scrolled="true"] .studio-header-inner {
+	background: color-mix(in srgb, var(--s-bg) 82%, transparent);
+	backdrop-filter: blur(18px);
+	border-color: var(--s-rule);
+	box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
 }
 
 .studio-brand {
@@ -104,7 +123,6 @@
 /* Full-bleed hero surface bleeding to y = 0 */
 .studio-hero {
 	min-height: 100dvh;
-	margin-top: -4.5rem;
 	padding-top: 5.5rem;
 	padding-bottom: 3rem;
 	display: flex;
@@ -787,9 +805,7 @@
 
 /* Contact form */
 .studio-form {
-	margin-top: 3rem;
-	padding-top: 2.5rem;
-	border-top: 1px solid var(--s-rule);
+	margin-top: 2.25rem;
 	display: flex;
 	flex-direction: column;
 	gap: 1.25rem;

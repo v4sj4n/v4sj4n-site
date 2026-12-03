@@ -7,6 +7,7 @@ import {
 	HeroStage,
 } from "@/components/AppleMotion";
 import { ContactForm } from "@/components/ContactForm";
+import { FloatingHeader } from "@/components/FloatingHeader";
 import {
 	SelectedWorkStage,
 	type WorkItem,
@@ -156,18 +157,20 @@ export default async function HomePage({ params }: Props) {
 
 	return (
 		<div className="studio">
-			<header className="studio-header">
-				<div className="studio-wrap studio-header-inner">
-					<a href="#top" className="studio-brand">
-						Vasjan Çupri
-					</a>
-					<nav aria-label="Primary" className="studio-nav">
-						<a href="#work">{nav("projects")}</a>
-						<a href="#contact">{nav("contact")}</a>
-						<ThemeToggle />
-					</nav>
-				</div>
-			</header>
+			<FloatingHeader
+				className="studio-header"
+				innerClassName="studio-wrap studio-header-inner"
+				variant="studio"
+			>
+				<a href="#top" className="studio-brand">
+					Vasjan Çupri
+				</a>
+				<nav aria-label="Primary" className="studio-nav">
+					<a href="#work">{nav("projects")}</a>
+					<a href="#contact">{nav("contact")}</a>
+					<ThemeToggle />
+				</nav>
+			</FloatingHeader>
 
 			<main id="main">
 				<HeroStage
@@ -207,6 +210,9 @@ export default async function HomePage({ params }: Props) {
 							</h2>
 							<p className="studio-contact-copy">{c("description")}</p>
 						</AppleReveal>
+						<AppleReveal delay={0.06}>
+							<ContactForm />
+						</AppleReveal>
 						<GsapStaggerList className="studio-channels">
 							{channels.map(({ key, href }) => (
 								<GsapStaggerItem key={key}>
@@ -232,9 +238,6 @@ export default async function HomePage({ params }: Props) {
 								</GsapStaggerItem>
 							))}
 						</GsapStaggerList>
-						<AppleReveal delay={0.1}>
-							<ContactForm />
-						</AppleReveal>
 					</div>
 				</section>
 			</main>
