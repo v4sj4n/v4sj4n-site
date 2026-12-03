@@ -9,7 +9,6 @@ import {
 import { useEffect, useState } from "react";
 
 const morphEase = [0.19, 1, 0.22, 1] as const;
-const trackedSections = ["work", "contact"] as const;
 
 export function FloatingHeader({
 	children,
@@ -47,49 +46,44 @@ export function FloatingHeader({
 	});
 
 	useEffect(() => {
-		const sections = trackedSections
-			.map((id) => document.getElementById(id))
-			.filter((el): el is HTMLElement => el !== null);
-		if (sections.length === 0) return;
+		const syncSection = () => {
+			const workEl = document.getElementById("work");
+			const contactEl = document.getElementById("contact");
+			const threshold = window.innerHeight * 0.45;
+			const atBottom =
+				window.scrollY + window.innerHeight >=
+				document.documentElement.scrollHeight - 24;
 
-		const observer = new IntersectionObserver(
-			(entries) => {
-				for (const entry of entries) {
-					if (!entry.isIntersecting) continue;
-					const id = entry.target.id as "work" | "contact";
-					setActiveSection(id);
-					if (window.location.hash !== `#${id}`) {
-						history.replaceState(null, "", `#${id}`);
-					}
-				}
-			},
-			{ rootMargin: "-35% 0px -55% 0px", threshold: 0 },
-		);
+			let next: "top" | "work" | "contact" = "top";
+			if (
+				contactEl &&
+				(atBottom || contactEl.getBoundingClientRect().top <= threshold)
+			) {
+				next = "contact";
+			} else if (workEl && workEl.getBoundingClientRect().top <= threshold) {
+				next = "work";
+			}
 
-		for (const section of sections) observer.observe(section);
+			setActiveSection(next);
 
-		const clearHashInHero = () => {
-			const first = sections[0];
-			if (!first) return;
-			const firstTop = first.getBoundingClientRect().top + window.scrollY;
-			if (window.scrollY < firstTop - window.innerHeight * 0.45) {
-				setActiveSection("top");
-				if (window.location.hash !== "") {
-					history.replaceState(
-						null,
-						"",
-						window.location.pathname + window.location.search,
-					);
-				}
+			const targetHash = next === "top" ? "" : `#${next}`;
+			if (window.location.hash !== targetHash) {
+				history.replaceState(
+					null,
+					"",
+					targetHash
+						? targetHash
+						: window.location.pathname + window.location.search,
+				);
 			}
 		};
 
-		clearHashInHero();
-		window.addEventListener("scroll", clearHashInHero, { passive: true });
-
+		syncSection();
+		window.addEventListener("scroll", syncSection, { passive: true });
+		window.addEventListener("resize", syncSection, { passive: true });
 		return () => {
-			observer.disconnect();
-			window.removeEventListener("scroll", clearHashInHero);
+			window.removeEventListener("scroll", syncSection);
+			window.removeEventListener("resize", syncSection);
 		};
 	}, []);
 
